@@ -98,10 +98,12 @@ export class Solicitud implements OnInit {
   const tipo = data.tipo === 'trabajador' ? 'Trabajador' : 'Empresa';
   
   // Título y Subtítulo
-  doc.setFontSize(18);
-  doc.text(`SOLICITUD DE BAJA DE ${tipo.toUpperCase()}`, 105, 20, { align: 'center' });
-  doc.setFontSize(12);
-  doc.text('Datos de la Solicitud', 10, 35);
+doc.setFillColor(108, 136, 247);
+doc.rect(0, 0, 210, 25, 'F'); // barra superior
+doc.setTextColor(255, 255, 255);
+doc.setFontSize(16);
+doc.text(`SOLICITUD DE BAJA - ${tipo.toUpperCase()}`, 105, 16, { align: 'center' });
+doc.setTextColor(0, 0, 0);
 
   const tableData: any[][] = [
     ['Tipo de Solicitud', tipo],

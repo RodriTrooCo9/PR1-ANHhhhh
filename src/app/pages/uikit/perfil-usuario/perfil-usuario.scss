@@ -2,91 +2,98 @@
     background-image: url('../../../../assets/img/banner.jpg');
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-attachment: fixed; /* Opcional: para que el fondo no se mueva al hacer scroll */
+    padding: 2rem;
 }
 
+/* Tarjeta principal con efecto Glassmorphism */
 .surface-card {
-    backdrop-filter: blur(10px);
-    background: rgba(255, 255, 255, 0.9);
-    border-radius: 1.5rem;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-    transition: transform 0.3s ease;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 2rem;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    padding: 2.5rem;
 }
-
 .surface-card:hover {
-    transform: scale(1.01);
+    transform: scale(1.02);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
 
-/* Avatar circular con efecto */
+/* Avatar circular mejorado */
 img {
     border-radius: 50%;
-    border: 5px solid #6c88f7;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 6px solid rgba(108, 136, 247, 0.8);
+    box-shadow: 0 0 25px rgba(108, 136, 247, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
-
 img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 0 15px rgba(108, 136, 247, 0.7);
+    transform: rotateY(8deg) scale(1.07);
+    box-shadow: 0 0 35px rgba(108, 136, 247, 0.8);
 }
 
-/* Título */
-.text-3xl {
-    font-size: 2rem;
-    font-weight: 700;
-    color: #333;
+/* Nombre con gradiente */
+.text-4xl.font-bold {
+    font-size: 2.8rem;
+    background: linear-gradient(90deg, #6c88f7, #9b59b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.3rem;
 }
 
-/* Panel headers modernizados */
+/* Profesión más elegante */
+.text-xl.text-500 {
+    font-size: 1.2rem;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Headers de paneles con degradados */
 .p-panel-header-modern {
     font-weight: 600;
     font-size: 1.1rem;
     padding: 0.8rem 1rem;
-    border-radius: 10px;
+    border-radius: 12px;
     margin-bottom: 0.8rem;
     transition: all 0.3s ease;
-    background: linear-gradient(90deg, #f9f9f9, #fff);
-    border-left: 6px solid;
-    cursor: pointer;
+    color: #fff;
 }
 
+/* Colores con degradados */
+.p-panel-header.antonio { background: linear-gradient(90deg, #6c88f7, #4a60d9); }
+.p-panel-header.demografia { background: linear-gradient(90deg, #92e071, #4a7f2d); }
+.p-panel-header.tecnologia { background: linear-gradient(90deg, #f7a36c, #c75c1c); }
+.p-panel-header.personal { background: linear-gradient(90deg, #9b59b6, #6c3483); }
+.p-panel-header.motivaciones { background: linear-gradient(90deg, #16a085, #0e6655); }
+.p-panel-header.objetivo { background: linear-gradient(90deg, #3498db, #21618c); }
+.p-panel-header.escenario { background: linear-gradient(90deg, #e67e22, #a04000); }
+.p-panel-header.caracteristicas { background: linear-gradient(90deg, #2ecc71, #196f3d); }
+.p-panel-header.acciones { background: linear-gradient(90deg, #e74c3c, #922b21); }
+
+/* Animación al hover */
 .p-panel-header-modern:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
 }
-
-/* Colores personalizados (manteniendo tu esquema) */
-.p-panel-header.antonio { border-color: #6c88f7; color: #6c88f7; }
-.p-panel-header.demografia { border-color: #92e071; color: #4a7f2d; }
-.p-panel-header.tecnologia { border-color: #f7a36c; color: #c75c1c; }
-.p-panel-header.personal { border-color: #9b59b6; color: #6c3483; }
-.p-panel-header.motivaciones { border-color: #16a085; color: #0e6655; }
-.p-panel-header.objetivo { border-color: #3498db; color: #21618c; }
-.p-panel-header.escenario { border-color: #e67e22; color: #a04000; }
-.p-panel-header.caracteristicas { border-color: #2ecc71; color: #196f3d; }
-.p-panel-header.acciones { border-color: #e74c3c; color: #922b21; }
 
 /* Listas más limpias */
-ul {
-    padding-left: 1rem;
-}
-
 ul li {
-    margin: 0.4rem 0;
-    font-size: 0.95rem;
-    color: #444;
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.5;
 }
 
-/* Asegurar que el contenido del panel no tenga bordes o fondos extra */
-.p-panel-content {
-    border: none !important;
-    background-color: transparent !important;
+/* Animación de entrada */
+.grid .col-12 {
+    animation: fadeUp 0.6s ease forwards;
+    opacity: 0;
 }
-
-/* Ajuste de margen para la sección del nombre y profesión */
-.text-4xl.font-bold {
-    margin-bottom: 0.5rem;
+@keyframes fadeUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
 }

@@ -1,0 +1,95 @@
+<div class="p-5">
+    <div class="text-3xl font-bold mb-5 text-center">Área Técnica</div>
+    
+    <p-panel header="Aprobación de Registros" styleClass="shadow-2">
+        <p-table #dt [value]="registros" [rows]="10" [loading]="loading" [rowHover]="true" [showGridlines]="true" [paginator]="true"
+                 [globalFilterFields]="['nombre', 'tipo', 'fechaRegistro', 'estado']" responsiveLayout="scroll">
+            
+            <ng-template pTemplate="caption">
+                <div class="flex justify-content-end">
+                    <p-iconfield iconPosition="left">
+                        <p-inputicon>
+                            <i class="pi pi-search"></i>
+                        </p-inputicon>
+                        <input pInputText type="text" (input)="onGlobalFilter(dt, $event)" placeholder="Buscar..." />
+                    </p-iconfield>
+                </div>
+            </ng-template>
+
+            <ng-template pTemplate="header">
+                <tr>
+                    <th pSortableColumn="nombre">Nombre <p-sortIcon field="nombre"></p-sortIcon></th>
+                    <th pSortableColumn="tipo">Tipo <p-sortIcon field="tipo"></p-sortIcon></th>
+                    <th pSortableColumn="fechaRegistro">Fecha de Registro <p-sortIcon field="fechaRegistro"></p-sortIcon></th>
+                    <th pSortableColumn="estado">Estado <p-sortIcon field="estado"></p-sortIcon></th>
+                    <th class="w-10rem">Acciones</th>
+                </tr>
+            </ng-template>
+
+            <ng-template pTemplate="body" let-reg>
+                <tr>
+                    <td>{{ reg.nombre }}</td>
+                    <td><p-tag [value]="reg.tipo" [severity]="reg.tipo === 'Empresa' ? 'info' : 'secondary'"></p-tag></td>
+                    <td>{{ reg.fechaRegistro | date: 'dd/MM/yyyy' }}</td>
+                    <td><p-tag [value]="reg.estado" [severity]="getSeverity(reg.estado)"></p-tag></td>
+                    <td>
+                        <p-button icon="pi pi-folder-open" class="p-button-outlined p-button-sm mr-2" pTooltip="Revisar" (click)="revisarRegistro(reg)"></p-button>
+                        <p-button icon="pi pi-check" severity="success" class="p-button-sm mr-2" pTooltip="Aprobar" (click)="aprobarRegistro(reg)"></p-button>
+                        <p-button icon="pi pi-times" severity="danger" class="p-button-sm" pTooltip="Rechazar" (click)="rechazarRegistro(reg)"></p-button>
+                    </td>
+                </tr>
+            </ng-template>
+
+            <ng-template pTemplate="emptymessage">
+                <tr>
+                    <td colspan="5">No se encontraron registros pendientes.</td>
+                </tr>
+            </ng-template>
+            <ng-template pTemplate="loadingbody">
+                <tr>
+                    <td colspan="5">Cargando registros. Por favor espere.</td>
+                </tr>
+            </ng-template>
+        </p-table>
+    </p-panel>
+
+    <p-dialog header="Revisión de Registro" [(visible)]="displayDialog" [modal]="true" [style]="{width: '50vw'}" [draggable]="false" [resizable]="false">
+        <ng-template pTemplate="content">
+            <div *ngIf="selectedRegistro" class="p-fluid">
+                <div class="field">
+                    <label class="font-bold">Nombre:</label>
+                    <p>{{ selectedRegistro.nombre }}</p>
+                </div>
+                <div class="field">
+                    <label class="font-bold">Tipo:</label>
+                    <p>{{ selectedRegistro.tipo }}</p>
+                </div>
+                <div class="field">
+                    <label class="font-bold">Fecha de Registro:</label>
+                    <p>{{ selectedRegistro.fechaRegistro | date: 'dd/MM/yyyy' }}</p>
+                </div>
+                <div class="field">
+                    <label class="font-bold">Estado Actual:</label>
+                    <p-tag [value]="selectedRegistro.estado" [severity]="getSeverity(selectedRegistro.estado)"></p-tag>
+                </div>
+                <div class="field mt-4">
+                    <label class="font-bold">Información Adicional:</label>
+                    <p class="mt-2">{{ selectedRegistro.detalles.informacion }}</p>
+                </div>
+                <div class="field mt-4" *ngIf="selectedRegistro.detalles.documentosAdjuntos?.length">
+                    <label class="font-bold">Documentos Adjuntos:</label>
+                    <ul class="list-none p-0 mt-2">
+                        <li *ngFor="let doc of selectedRegistro.detalles.documentosAdjuntos">
+                            <i class="pi pi-file-o mr-2"></i> {{ doc }}
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </ng-template>
+        
+        <ng-template pTemplate="footer">
+            <p-button (click)="rechazarRegistro(selectedRegistro!)" label="Rechazar" icon="pi pi-times" severity="danger" class="p-button-sm mr-2"></p-button>
+            <p-button (click)="aprobarRegistro(selectedRegistro!)" label="Aprobar" icon="pi pi-check" severity="success" class="p-button-sm"></p-button>
+        </ng-template>
+    </p-dialog>
+</div>

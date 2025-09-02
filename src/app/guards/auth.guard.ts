@@ -1,36 +1,18 @@
-// src/app/guards/auth.guard.ts
-import { Injectable } from '@angular/core';
-import { CanActivate, ActivatedRouteSnapshot, RouterStateSnapshot, Router, UrlTree } from '@angular/router';
-import { Observable } from 'rxjs';
-import { AuthService } from '../services/auth.service';
+import { inject } from '@angular/core';
+import { CanActivateFn, Router } from '@angular/router';
 
-@Injectable({
-  providedIn: 'root'
-})
-export class AuthGuard implements CanActivate {
-  constructor(private authService: AuthService, private router: Router) {}
+// Este es el guard funcional (desde Angular v14)
+export const authGuard: CanActivateFn = (route, state) => {
+  const router = inject(Router);
+  
+  // Lógica de simulación para verificar si el usuario está autenticado
+  const isAuthenticated = true; // Por ahora, lo ponemos en 'true' para probar
 
-  canActivate(
-    route: ActivatedRouteSnapshot,
-    state: RouterStateSnapshot
-  ): Observable<boolean | UrlTree> | Promise<boolean | UrlTree> | boolean | UrlTree {
-    const requiredRoles = route.data['roles'] as Array<string>; // Roles esperados de la ruta
-
-    if (!this.authService.isLoggedIn()) {
-      return this.router.createUrlTree(['/auth/login']);
-    }
-
-    const currentUserRole = this.authService.getCurrentUserRole();
-
-    if (requiredRoles && requiredRoles.length > 0) {
-      if (currentUserRole && requiredRoles.includes(currentUserRole)) {
-        return true; // Usuario tiene el rol necesario
-      } else {
-        // No tiene el rol, redirige a una página de acceso denegado
-        return this.router.createUrlTree(['/auth/access']);
-      }
-    }
-
-    return true; // Si no se especifican roles, cualquier usuario logueado puede acceder
+  if (isAuthenticated) {
+    return true; // Permite el acceso a la ruta
+  } else {
+    // Si no está autenticado, redirige al usuario a la página de inicio o de login
+    router.navigate(['/login']);
+    return false; // Bloquea el acceso a la ruta
   }
-}
+};

@@ -1,0 +1,80 @@
+/* Contenedor general */
+.card {
+  border-radius: 1.5rem;
+  //background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.01);
+}
+/* Estilo por defecto (modo claro) */
+.surface-card {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* Cuando estás en modo oscuro */
+.dark .surface-card {
+//  background: rgba(20, 20, 20, 0.7); /* o transparent si quieres sin fondo */
+  background: transparent; 
+}
+
+
+/* Títulos de secciones */
+h2 {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 5px;
+    height: 70%;
+    width: 5px;
+    background: linear-gradient(180deg, #6c88f7, #9b59b6);
+    border-radius: 4px;
+  }
+}
+
+
+
+/* Campos de formulario */
+.field label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #34495e;
+}
+input[pInputText], textarea[pInputTextarea], select {
+  border-radius: 0.7rem !important;
+  border: 1px solid #dcdfe6;
+  padding: 0.75rem 1rem;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+
+  &:focus {
+    border-color: #6c88f7;
+    box-shadow: 0 0 0 3px rgba(108, 136, 247, 0.25);
+  }
+}
+
+/* File Upload */
+.p-fileupload .p-button {
+  border-radius: 0.7rem;
+  background: linear-gradient(90deg, #6c88f7, #9b59b6);
+  border: none;
+}
+
+/* Botones */
+.p-button {
+  border-radius: 0.8rem !important;
+  padding: 0.7rem 1.4rem !important;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(108, 136, 247, 0.2);
+  transition: all 0.3s ease;
+}

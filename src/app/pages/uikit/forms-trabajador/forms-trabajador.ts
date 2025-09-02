@@ -12,17 +12,14 @@ import { CheckboxModule } from 'primeng/checkbox';
 import { ToastModule } from 'primeng/toast';
 import { InputGroupModule } from 'primeng/inputgroup';
 import { InputGroupAddonModule } from 'primeng/inputgroupaddon';
-
 import { SelectModule } from 'primeng/select';
 import { DatePickerModule } from 'primeng/datepicker'; 
-//import { DropdownModule } from 'primeng/dropdown';
-//import { CalendarModule } from 'primeng/calendar';
-
 import { PerfilService } from '../../../services/perfil.service';
 import { Usuario } from '../../../models/perfil-usuario.model';
 
 
 import { MessageService } from 'primeng/api';
+import { LugaresService, LugarEmision } from '../../../services/lugares.service';
 
 @Component({
   selector: 'app-formulario-empleado',
@@ -54,17 +51,7 @@ export class FormsTrabajador implements OnInit {
   
   experiencias: any[] = [{ empresa: '', cargo: '', fechaInicio: null, fechaFin: null }];
 
-  lugaresEmision = [
-    { name: 'La Paz', code: 'LPZ' },
-    { name: 'Cochabamba', code: 'CBA' },
-    { name: 'Santa Cruz', code: 'SCZ' },
-    { name: 'Oruro', code: 'ORU' },
-    { name: 'Potosí', code: 'PTI' },
-    { name: 'Tarija', code: 'TJA' },
-    { name: 'Sucre', code: 'SRE' },
-    { name: 'Beni', code: 'BEN' },
-    { name: 'Pando', code: 'PND' }
-  ];
+  lugaresEmision: LugarEmision[] = [];
 
   tiposContrato = [
     { name: 'Plazo Fijo', code: 'FIJO' },
@@ -73,12 +60,26 @@ export class FormsTrabajador implements OnInit {
 
   constructor(
     private messageService: MessageService,
-    private perfilService: PerfilService) { }
+    private perfilService: PerfilService,
+    private lugaresService: LugaresService
+  ) { }
 
   ngOnInit(): void {
     this.trabajador = {
       tieneTituloProfesional: false
     };
+    this.lugaresService.getLugaresEmision().subscribe(
+      (data) => {
+        this.lugaresEmision = data;
+        console.log('Lugares de emisión cargados desde la API:', this.lugaresEmision);
+      },
+      (error) => {
+        console.error('Error al cargar los lugares de emisión:', error);
+        this.messageService.add({ severity: 'error', summary: 'Error', detail: 'No se pudieron cargar los lugares de emisión.' });
+      }
+    )
+     
+    
   }
 
   enviarFormulario() {
@@ -90,17 +91,17 @@ export class FormsTrabajador implements OnInit {
       id: '1', 
       nombre: this.trabajador.nombresApellidos.split(' ')[0],
       apellido: this.trabajador.nombresApellidos.split(' ').slice(1).join(' '),
-      email: '', // No está en el formulario, se podría añadir
+      email: '', 
       telefono: this.trabajador.numeroCelular,
       fechaNacimiento: this.trabajador.fechaNacimiento,
       direccion: this.trabajador.direccionDomicilio,
-      rol: 'Empleado', // Valor por defecto
-      bio: '', // Se podría añadir un campo de biografía al formulario
-      habilidades: [], // Se podría añadir un campo de habilidades
-      edad: 0, // Se puede calcular a partir de la fecha de nacimiento
-      ingresos: 0, // Se podría añadir este campo
-      profesion: '', // Se podría añadir este campo
-      avatarUrl: '' // Se podría añadir la URL de la foto subida
+      rol: 'Empleado',  
+      bio: '', 
+      habilidades: [],
+      edad: 0, 
+      ingresos: 0,  
+      profesion: '',  
+      avatarUrl: '' 
     };
 
 

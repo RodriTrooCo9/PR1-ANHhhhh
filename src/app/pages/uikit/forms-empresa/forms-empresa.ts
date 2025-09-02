@@ -26,6 +26,7 @@ import { FloatLabelModule } from 'primeng/floatlabel';
 import { InputNumberModule } from 'primeng/inputnumber';
 import { ToggleSwitchModule } from 'primeng/toggleswitch';
 import { DataSharingService } from '@/services/data-sharing.service';
+import { CanComponentDeactivate } from '@/guards/unsaved-changes-guard';
 
 export interface Empresa {
   nombre: string;
@@ -69,7 +70,8 @@ export interface Empresa {
   styleUrls: ['./forms-empresa.scss'],
   providers: [DepartamentoService, NodeService, MessageService]
 })
-export class FormsEmpresa implements OnInit {
+export class FormsEmpresa implements OnInit, CanComponentDeactivate {
+  hasUnsavedChanges = false;
 
   // Variable para controlar la visibilidad del diálogo modal
   mostrarDialogoExito: boolean = false;
@@ -134,7 +136,7 @@ export class FormsEmpresa implements OnInit {
       this.autoValue = countries;
     });
   }
-
+  
   areas = [
     { label: 'Doméstica', value: 'Domestica' },
     { label: 'Comercial', value: 'Comercial' },
@@ -238,5 +240,22 @@ export class FormsEmpresa implements OnInit {
       this.formulario.fotoEmpresa = file;
       console.log('Archivo seleccionado:', file.name);
     }
+  }
+
+
+  canDeactivate(): boolean {
+    if (this.hasUnsavedChanges) {
+      return confirm('Tienes cambios sin guardar. ¿Estás seguro de que quieres salir?');
+    }
+    return true;
+  }
+
+  onFormChange() {
+    this.hasUnsavedChanges = true;
+  }
+
+  saveForm() {
+    // Lógica para guardar el formulario
+    this.hasUnsavedChanges = false;
   }
 }

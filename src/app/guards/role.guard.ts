@@ -11,14 +11,15 @@ export const roleGuard: CanActivateFn = (route, state) => {
   const requiredRoles = route.data['roles'] as Array<string>;
 
   if (!requiredRoles || requiredRoles.length === 0) {
-    return true;
+    return true; // No se requiere ningún rol, permite el acceso
   }
 
-  const userRole = authService.getUserRole();
+  // Corregido: Accede a la propiedad "userRole" del servicio
+  const userRole = authService.userRole;
 
   if (!userRole) {
-    // No hay rol para el usuario, no está autenticado o el token es inválido
-    authService.logout(); // Limpiar token inválido
+    // No hay rol para el usuario (no autenticado o token inválido)
+    authService.logout(); // Opcional: limpiar token
     router.navigate(['/login']);
     return false;
   }
@@ -27,9 +28,9 @@ export const roleGuard: CanActivateFn = (route, state) => {
   if (requiredRoles.includes(userRole)) {
     return true; // El usuario tiene el rol requerido, permite el acceso
   } else {
-    // El usuario no tiene el rol requerido, redirige a una página de acceso denegado o al dashboard
+    // El usuario no tiene el rol, redirige a una página de acceso denegado
     console.warn(`Acceso denegado: El usuario con rol "${userRole}" intentó acceder a una ruta que requiere roles: ${requiredRoles.join(', ')}`);
-    router.navigate(['/accessdenied']); // Crea una página para "Acceso Denegado"
+    router.navigate(['/accessdenied']); 
     return false;
   }
 };

@@ -1,9 +1,10 @@
 // src/app/app.routes.ts
 import { Routes } from '@angular/router';
-import { AppLayout } from './app/layout/component/app.layout'; // Asegúrate de que esta ruta sea correcta
-import { Dashboard } from './app/pages/dashboard/dashboard';     // Asegúrate de que esta ruta sea correcta
-import { Notfound } from './app/pages/notfound/notfound/notfound'; // Asegúrate de que esta ruta sea correcta
-import { AuthGuard } from './app/guards/auth.guard'; 
+import { AppLayout } from './app/layout/component/app.layout'; 
+import { Dashboard } from './app/pages/dashboard/dashboard';     
+import { Notfound } from './app/pages/notfound/notfound/notfound'; 
+
+import { authGuard } from './app/guards/auth.guard'; 
 export const appRoutes: Routes = [
     {
         path: 'login',
@@ -16,7 +17,7 @@ export const appRoutes: Routes = [
     {
         path: '', 
         component: AppLayout,
-        canActivate: [AuthGuard], 
+        canActivate: [authGuard], 
         children: [
             { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
             { path: 'dashboard', component: Dashboard },

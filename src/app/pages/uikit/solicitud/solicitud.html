@@ -4,7 +4,7 @@
     
     <form [formGroup]="solicitudForm" (ngSubmit)="generarPDF()">
       
-      <h2 class="text-xl font-semibold mb-4 mt-6">Datos Generales</h2>
+      <h2 class="text-xl font-semibold mb-4  ">Datos Generales</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
         <div class="field">
           <label for="tipo" class="block font-medium mb-2">Tipo de Solicitud</label>
@@ -106,18 +106,20 @@
           <p-fileUpload name="adjuntos" customUpload="true" (uploadHandler)="onUpload($event)" accept=".pdf,.doc,.docx" maxFileSize="1000000" chooseLabel="Subir Archivos"></p-fileUpload>
         </div>
       </div>
-      <p-dialog header="Solicitud Enviada" [(visible)]="mostrarDialogo" [modal]="true" [style]="{ width: '400px' }" [baseZIndex]="10000"
+ <p-dialog header="✅ Solicitud Enviada" [(visible)]="mostrarDialogo" [modal]="true"
+  [style]="{ width: '420px' }" [baseZIndex]="10000"
   [draggable]="false" [resizable]="false">
   <div class="text-center">
     <i class="pi pi-check-circle text-6xl text-green-500 mb-4"></i>
-    <p>La solicitud ha sido enviada exitosamente.</p>
-    <p class="font-bold">¿Desea generar el PDF de autorización?</p>
+    <p class="text-lg">La solicitud ha sido enviada exitosamente.</p>
+    <p class="font-semibold text-gray-600">¿Desea generar el PDF de autorización?</p>
   </div>
   <ng-template pTemplate="footer">
-    <p-button label="No" icon="pi pi-times" (click)="mostrarDialogo = false" styleClass="p-button-text"></p-button>
-    <p-button label="Generar PDF" icon="pi pi-file-pdf" (click)="generarPDF()">d</p-button>
+    <p-button label="Cancelar" icon="pi pi-times" (click)="mostrarDialogo = false" styleClass="p-button-text"></p-button>
+    <p-button label="Generar PDF" icon="pi pi-file-pdf" (click)="generarPDF()" styleClass="p-button-success"></p-button>
   </ng-template>
 </p-dialog>
+
 
       <div class="flex justify-content-end">
         <p-button label="Generar PDF" icon="pi pi-file-pdf" type="submit"></p-button>

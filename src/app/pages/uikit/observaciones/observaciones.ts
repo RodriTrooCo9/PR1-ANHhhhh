@@ -1,5 +1,3 @@
-// src/app/componentes/observaciones/observaciones.component.ts
-
 import { Component, Input, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
@@ -27,29 +25,26 @@ export class Observaciones implements OnInit {
   @Input() datosFormulario: any = {};
   
   sinObservaciones: boolean = true;
-  documentosAceptados: string[] = []; // Array para los documentos aceptados
-
+  documentosAceptados: string[] = []; 
+  
   constructor() {}
 
   ngOnInit(): void {
-    // Verificamos si el array de observaciones está vacío
+    // Si el array de observaciones está vacío, el formulario fue aceptado
     this.sinObservaciones = this.observaciones.length === 0;
 
     if (this.sinObservaciones) {
-      // Aquí puedes simular qué documentos fueron aceptados
-      // En un caso real, esta información vendría del backend
+      // Simulación de los documentos aceptados
       this.documentosAceptados = [
         'Formulario de datos personales',
         'Copia de Carnet de Identidad',
         'Foto de perfil',
-        // 'Título profesional' (si aplica)
       ];
     }
   }
 
   volverAFormulario() {
-    // Lógica para volver al formulario
     console.log('Volviendo al formulario...');
-    // Emitir evento, redireccionar, etc.
+    // Lógica para navegar de regreso al formulario, si es necesario
   }
 }

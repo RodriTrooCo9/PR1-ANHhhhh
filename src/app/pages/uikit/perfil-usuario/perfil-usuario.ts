@@ -58,7 +58,7 @@ export class PerfilUsuario implements OnInit {
         habilidades: ['Angular', 'TypeScript', 'HTML', 'CSS', 'PrimeNG'],
         edad: 33,
         ingresos: 50000,
-        profesion: 'Software Developer'
+        profesion: 'instalador '
       };
     }
   }

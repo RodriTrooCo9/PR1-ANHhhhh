@@ -35,6 +35,7 @@ import {AppFooter} from '../../../layout/component/footer/footer.component';
   styleUrls: ['./login.scss']  // Ruta a tus estilos SCSS (o .css)
 })
 export class Login {
+
   loginForm: FormGroup;
   errorMessage: string | null = null;
   isLoading: boolean = false; // Variable para controlar el estado de carga del botón
@@ -64,9 +65,9 @@ export class Login {
 
     if (this.loginForm.valid) { // Verificar si el formulario es válido
       const { email, password } = this.loginForm.value; // Obtener los valores del formulario
-
+      const credenciales = { login: email, clave: password };
       // Llamar al servicio de autenticación para intentar el login
-      this.authService.login({ email, password }).subscribe({
+      this.authService.login(credenciales).subscribe({
         next: (response) => {
           // Si el login es exitoso
           console.log('Login exitoso:', response);

@@ -1,68 +1,66 @@
 import {
   SelectButtonModule
-} from "./chunk-ICXIQHAB.js";
-import "./chunk-UGK3ZJEU.js";
-import {
-  RadioButton,
-  RadioButtonModule
-} from "./chunk-UNDM7WJ5.js";
-import {
-  DatePicker,
-  DatePickerModule
-} from "./chunk-IB7RQFEO.js";
-import {
-  Paginator,
-  PaginatorModule
-} from "./chunk-5PK5J7ZC.js";
+} from "./chunk-2RWUKF4N.js";
+import "./chunk-6QP4ZT6J.js";
 import {
   Select,
   SelectModule
-} from "./chunk-YOYF2CPI.js";
-import "./chunk-XIYXMG2R.js";
+} from "./chunk-SOLYUL7W.js";
+import {
+  RadioButton,
+  RadioButtonModule
+} from "./chunk-QX346VQE.js";
 import {
   InputNumber,
   InputNumberModule
-} from "./chunk-YOAT3WCU.js";
-import "./chunk-MR4AJPWZ.js";
-import {
-  Checkbox,
-  CheckboxModule
-} from "./chunk-DBWLJPWR.js";
-import "./chunk-H3CGXSAQ.js";
-import {
-  Button,
-  ButtonModule
-} from "./chunk-YWWEYKUC.js";
-import {
-  Badge,
-  BadgeModule
-} from "./chunk-WT5E2CD3.js";
-import "./chunk-MRDY6K77.js";
+} from "./chunk-IPECLTWX.js";
+import "./chunk-FXZHWCNW.js";
+import "./chunk-H3EIPJZU.js";
+import "./chunk-4FPCPBHO.js";
 import {
   Scroller,
   ScrollerModule
-} from "./chunk-L7ID3TG4.js";
-import "./chunk-XYRG6PAI.js";
+} from "./chunk-FNW2BO6V.js";
+import {
+  Checkbox,
+  CheckboxModule
+} from "./chunk-NC5ZUA34.js";
+import {
+  DatePicker,
+  DatePickerModule
+} from "./chunk-BQOKNSNY.js";
+import "./chunk-P7CHU3PJ.js";
 import {
   InputText,
   InputTextModule
-} from "./chunk-G5QLFABI.js";
-import "./chunk-PJUFEZRD.js";
-import "./chunk-IIFF2CQF.js";
-import "./chunk-7DPJUQZG.js";
-import "./chunk-6PBBDZZF.js";
-import "./chunk-UYSOBPEB.js";
+} from "./chunk-5QVAONKK.js";
 import {
-  ConnectedOverlayScrollHandler,
-  DomHandler
-} from "./chunk-BEP57GJV.js";
+  Button,
+  ButtonModule
+} from "./chunk-7DA7JVWZ.js";
+import "./chunk-GLJ7J2V4.js";
+import "./chunk-RXKWHELP.js";
+import "./chunk-6PBBDZZF.js";
+import "./chunk-6LGHJDCE.js";
+import "./chunk-H35APPLX.js";
+import "./chunk-U4Y5JKDQ.js";
+import {
+  Badge,
+  BadgeModule
+} from "./chunk-7V3DXWP2.js";
+import {
+  Ripple
+} from "./chunk-M3RBBALJ.js";
 import {
   ObjectUtils,
   UniqueComponentId,
   zindexutils
 } from "./chunk-LAEM3SZL.js";
-import "./chunk-ZXNEICR2.js";
 import {
+  AngleDoubleLeftIcon,
+  AngleDoubleRightIcon,
+  AngleLeftIcon,
+  AngleRightIcon,
   ArrowDownIcon,
   ArrowUpIcon,
   FilterIcon,
@@ -73,16 +71,20 @@ import {
   SortAmountUpAltIcon,
   SpinnerIcon,
   TrashIcon
-} from "./chunk-2EXMBWNY.js";
+} from "./chunk-SUJNV2D6.js";
+import {
+  ConnectedOverlayScrollHandler,
+  DomHandler
+} from "./chunk-VSR6KWX5.js";
 import {
   BaseIcon
-} from "./chunk-FUPVRA7V.js";
+} from "./chunk-J55WDKJL.js";
 import {
   BaseComponent
-} from "./chunk-AITF7HG7.js";
+} from "./chunk-CZ4SBWN5.js";
 import {
   BaseStyle
-} from "./chunk-PLWKCTGG.js";
+} from "./chunk-X23Z3ZPX.js";
 import {
   FilterMatchMode,
   FilterOperator,
@@ -91,7 +93,7 @@ import {
   PrimeTemplate,
   SharedModule,
   TranslationKeys
-} from "./chunk-DYFMZGDQ.js";
+} from "./chunk-NIHKOJT4.js";
 import "./chunk-27SGZOSB.js";
 import {
   animate,
@@ -105,8 +107,8 @@ import {
   NgModel,
   RequiredValidator
 } from "./chunk-ZMGJ2TH5.js";
-import "./chunk-YTZ24RPK.js";
-import "./chunk-J3SRS7RM.js";
+import "./chunk-UAMATYNM.js";
+import "./chunk-RQHLUIXL.js";
 import {
   CommonModule,
   NgClass,
@@ -128,6 +130,7 @@ import {
   Directive,
   ElementRef,
   EventEmitter,
+  HostBinding,
   HostListener,
   Injectable,
   Input,
@@ -139,6 +142,7 @@ import {
   ViewChild,
   ViewEncapsulation,
   booleanAttribute,
+  computed,
   forwardRef,
   inject,
   input,
@@ -192,14 +196,15 @@ import {
   ɵɵtemplate,
   ɵɵtemplateRefExtractor,
   ɵɵtext,
+  ɵɵtextInterpolate,
   ɵɵtextInterpolate1,
   ɵɵtwoWayBindingSet,
   ɵɵtwoWayListener,
   ɵɵtwoWayProperty,
   ɵɵviewQuery
 } from "./chunk-PU3FP5AQ.js";
-import "./chunk-G6ECYYJH.js";
 import "./chunk-YVXMBCE5.js";
+import "./chunk-G6ECYYJH.js";
 import {
   Subject
 } from "./chunk-RTGP7ALM.js";
@@ -250,23 +255,1276 @@ var FilterFillIcon = class _FilterFillIcon extends BaseIcon {
   }], null, null);
 })();
 
+// node_modules/@primeuix/styles/dist/paginator/index.mjs
+var style2 = "\n    .p-paginator {\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        flex-wrap: wrap;\n        background: dt('paginator.background');\n        color: dt('paginator.color');\n        padding: dt('paginator.padding');\n        border-radius: dt('paginator.border.radius');\n        gap: dt('paginator.gap');\n    }\n\n    .p-paginator-content {\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        flex-wrap: wrap;\n        gap: dt('paginator.gap');\n    }\n\n    .p-paginator-content-start {\n        margin-inline-end: auto;\n    }\n\n    .p-paginator-content-end {\n        margin-inline-start: auto;\n    }\n\n    .p-paginator-page,\n    .p-paginator-next,\n    .p-paginator-last,\n    .p-paginator-first,\n    .p-paginator-prev {\n        cursor: pointer;\n        display: inline-flex;\n        align-items: center;\n        justify-content: center;\n        line-height: 1;\n        user-select: none;\n        overflow: hidden;\n        position: relative;\n        background: dt('paginator.nav.button.background');\n        border: 0 none;\n        color: dt('paginator.nav.button.color');\n        min-width: dt('paginator.nav.button.width');\n        height: dt('paginator.nav.button.height');\n        transition:\n            background dt('paginator.transition.duration'),\n            color dt('paginator.transition.duration'),\n            outline-color dt('paginator.transition.duration'),\n            box-shadow dt('paginator.transition.duration');\n        border-radius: dt('paginator.nav.button.border.radius');\n        padding: 0;\n        margin: 0;\n    }\n\n    .p-paginator-page:focus-visible,\n    .p-paginator-next:focus-visible,\n    .p-paginator-last:focus-visible,\n    .p-paginator-first:focus-visible,\n    .p-paginator-prev:focus-visible {\n        box-shadow: dt('paginator.nav.button.focus.ring.shadow');\n        outline: dt('paginator.nav.button.focus.ring.width') dt('paginator.nav.button.focus.ring.style') dt('paginator.nav.button.focus.ring.color');\n        outline-offset: dt('paginator.nav.button.focus.ring.offset');\n    }\n\n    .p-paginator-page:not(.p-disabled):not(.p-paginator-page-selected):hover,\n    .p-paginator-first:not(.p-disabled):hover,\n    .p-paginator-prev:not(.p-disabled):hover,\n    .p-paginator-next:not(.p-disabled):hover,\n    .p-paginator-last:not(.p-disabled):hover {\n        background: dt('paginator.nav.button.hover.background');\n        color: dt('paginator.nav.button.hover.color');\n    }\n\n    .p-paginator-page.p-paginator-page-selected {\n        background: dt('paginator.nav.button.selected.background');\n        color: dt('paginator.nav.button.selected.color');\n    }\n\n    .p-paginator-current {\n        color: dt('paginator.current.page.report.color');\n    }\n\n    .p-paginator-pages {\n        display: flex;\n        align-items: center;\n        gap: dt('paginator.gap');\n    }\n\n    .p-paginator-jtp-input .p-inputtext {\n        max-width: dt('paginator.jump.to.page.input.max.width');\n    }\n\n    .p-paginator-first:dir(rtl),\n    .p-paginator-prev:dir(rtl),\n    .p-paginator-next:dir(rtl),\n    .p-paginator-last:dir(rtl) {\n        transform: rotate(180deg);\n    }\n";
+
+// node_modules/primeng/fesm2022/primeng-paginator.mjs
+var _c02 = ["dropdownicon"];
+var _c1 = ["firstpagelinkicon"];
+var _c2 = ["previouspagelinkicon"];
+var _c3 = ["lastpagelinkicon"];
+var _c4 = ["nextpagelinkicon"];
+var _c5 = (a0) => ({
+  $implicit: a0
+});
+var _c6 = (a0) => ({
+  pageLink: a0
+});
+function Paginator_div_0_ng_container_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainer(0);
+  }
+}
+function Paginator_div_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "div");
+    ɵɵtemplate(1, Paginator_div_0_ng_container_1_Template, 1, 0, "ng-container", 9);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("contentStart"));
+    ɵɵattribute("data-pc-section", "start");
+    ɵɵadvance();
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.templateLeft)("ngTemplateOutletContext", ɵɵpureFunction1(5, _c5, ctx_r0.paginatorState));
+  }
+}
+function Paginator_span_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "span");
+    ɵɵtext(1);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("current"));
+    ɵɵadvance();
+    ɵɵtextInterpolate(ctx_r0.currentPageReport);
+  }
+}
+function Paginator_button_2__svg_svg_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵnamespaceSVG();
+    ɵɵelement(0, "svg", 12);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(2);
+    ɵɵclassMap(ctx_r0.cx("firstIcon"));
+  }
+}
+function Paginator_button_2_span_2_1_ng_template_0_Template(rf, ctx) {
+}
+function Paginator_button_2_span_2_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_button_2_span_2_1_ng_template_0_Template, 0, 0, "ng-template");
+  }
+}
+function Paginator_button_2_span_2_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "span");
+    ɵɵtemplate(1, Paginator_button_2_span_2_1_Template, 1, 0, null, 13);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(2);
+    ɵɵclassMap(ctx_r0.cx("firstIcon"));
+    ɵɵadvance();
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.firstPageLinkIconTemplate || ctx_r0._firstPageLinkIconTemplate);
+  }
+}
+function Paginator_button_2_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r2 = ɵɵgetCurrentView();
+    ɵɵelementStart(0, "button", 10);
+    ɵɵlistener("click", function Paginator_button_2_Template_button_click_0_listener($event) {
+      ɵɵrestoreView(_r2);
+      const ctx_r0 = ɵɵnextContext();
+      return ɵɵresetView(ctx_r0.changePageToFirst($event));
+    });
+    ɵɵtemplate(1, Paginator_button_2__svg_svg_1_Template, 1, 2, "svg", 11)(2, Paginator_button_2_span_2_Template, 2, 3, "span", 0);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("first"));
+    ɵɵattribute("aria-label", ctx_r0.getAriaLabel("firstPageLabel"));
+    ɵɵadvance();
+    ɵɵproperty("ngIf", !ctx_r0.firstPageLinkIconTemplate && !ctx_r0._firstPageLinkIconTemplate);
+    ɵɵadvance();
+    ɵɵproperty("ngIf", ctx_r0.firstPageLinkIconTemplate || ctx_r0._firstPageLinkIconTemplate);
+  }
+}
+function Paginator__svg_svg_4_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵnamespaceSVG();
+    ɵɵelement(0, "svg", 14);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("prevIcon"));
+  }
+}
+function Paginator_span_5_1_ng_template_0_Template(rf, ctx) {
+}
+function Paginator_span_5_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_span_5_1_ng_template_0_Template, 0, 0, "ng-template");
+  }
+}
+function Paginator_span_5_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "span");
+    ɵɵtemplate(1, Paginator_span_5_1_Template, 1, 0, null, 13);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("prevIcon"));
+    ɵɵadvance();
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.previousPageLinkIconTemplate || ctx_r0._previousPageLinkIconTemplate);
+  }
+}
+function Paginator_span_6_button_1_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r3 = ɵɵgetCurrentView();
+    ɵɵelementStart(0, "button", 10);
+    ɵɵlistener("click", function Paginator_span_6_button_1_Template_button_click_0_listener($event) {
+      const pageLink_r4 = ɵɵrestoreView(_r3).$implicit;
+      const ctx_r0 = ɵɵnextContext(2);
+      return ɵɵresetView(ctx_r0.onPageLinkClick($event, pageLink_r4 - 1));
+    });
+    ɵɵtext(1);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const pageLink_r4 = ctx.$implicit;
+    const ctx_r0 = ɵɵnextContext(2);
+    ɵɵclassMap(ctx_r0.cx("page", ɵɵpureFunction1(5, _c6, pageLink_r4)));
+    ɵɵattribute("aria-label", ctx_r0.getPageAriaLabel(pageLink_r4))("aria-current", pageLink_r4 - 1 == ctx_r0.getPage() ? "page" : void 0);
+    ɵɵadvance();
+    ɵɵtextInterpolate1(" ", ctx_r0.getLocalization(pageLink_r4), " ");
+  }
+}
+function Paginator_span_6_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "span");
+    ɵɵtemplate(1, Paginator_span_6_button_1_Template, 2, 7, "button", 15);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("pages"));
+    ɵɵadvance();
+    ɵɵproperty("ngForOf", ctx_r0.pageLinks);
+  }
+}
+function Paginator_p_select_7_ng_template_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtext(0);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(2);
+    ɵɵtextInterpolate(ctx_r0.currentPageReport);
+  }
+}
+function Paginator_p_select_7_ng_container_2_ng_template_1_ng_container_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainer(0);
+  }
+}
+function Paginator_p_select_7_ng_container_2_ng_template_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_p_select_7_ng_container_2_ng_template_1_ng_container_0_Template, 1, 0, "ng-container", 9);
+  }
+  if (rf & 2) {
+    const item_r6 = ctx.$implicit;
+    const ctx_r0 = ɵɵnextContext(3);
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.jumpToPageItemTemplate)("ngTemplateOutletContext", ɵɵpureFunction1(2, _c5, item_r6));
+  }
+}
+function Paginator_p_select_7_ng_container_2_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainerStart(0);
+    ɵɵtemplate(1, Paginator_p_select_7_ng_container_2_ng_template_1_Template, 1, 4, "ng-template", 19);
+    ɵɵelementContainerEnd();
+  }
+}
+function Paginator_p_select_7_3_ng_template_0_ng_container_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainer(0);
+  }
+}
+function Paginator_p_select_7_3_ng_template_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_p_select_7_3_ng_template_0_ng_container_0_Template, 1, 0, "ng-container", 13);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(3);
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.dropdownIconTemplate || ctx_r0._dropdownIconTemplate);
+  }
+}
+function Paginator_p_select_7_3_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_p_select_7_3_ng_template_0_Template, 1, 1, "ng-template", 20);
+  }
+}
+function Paginator_p_select_7_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r5 = ɵɵgetCurrentView();
+    ɵɵelementStart(0, "p-select", 16);
+    ɵɵlistener("onChange", function Paginator_p_select_7_Template_p_select_onChange_0_listener($event) {
+      ɵɵrestoreView(_r5);
+      const ctx_r0 = ɵɵnextContext();
+      return ɵɵresetView(ctx_r0.onPageDropdownChange($event));
+    });
+    ɵɵtemplate(1, Paginator_p_select_7_ng_template_1_Template, 1, 1, "ng-template", 17)(2, Paginator_p_select_7_ng_container_2_Template, 2, 0, "ng-container", 18)(3, Paginator_p_select_7_3_Template, 1, 0, null, 18);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵproperty("options", ctx_r0.pageItems)("ngModel", ctx_r0.getPage())("disabled", ctx_r0.empty())("styleClass", ctx_r0.cx("pcJumpToPageDropdown"))("appendTo", ctx_r0.dropdownAppendTo || ctx_r0.$appendTo())("scrollHeight", ctx_r0.dropdownScrollHeight);
+    ɵɵattribute("aria-label", ctx_r0.getAriaLabel("jumpToPageDropdownLabel"));
+    ɵɵadvance(2);
+    ɵɵproperty("ngIf", ctx_r0.jumpToPageItemTemplate);
+    ɵɵadvance();
+    ɵɵproperty("ngIf", ctx_r0.dropdownIconTemplate || ctx_r0._dropdownIconTemplate);
+  }
+}
+function Paginator__svg_svg_9_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵnamespaceSVG();
+    ɵɵelement(0, "svg", 21);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("nextIcon"));
+  }
+}
+function Paginator_span_10_1_ng_template_0_Template(rf, ctx) {
+}
+function Paginator_span_10_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_span_10_1_ng_template_0_Template, 0, 0, "ng-template");
+  }
+}
+function Paginator_span_10_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "span");
+    ɵɵtemplate(1, Paginator_span_10_1_Template, 1, 0, null, 13);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("nextIcon"));
+    ɵɵadvance();
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.nextPageLinkIconTemplate || ctx_r0._nextPageLinkIconTemplate);
+  }
+}
+function Paginator_button_11__svg_svg_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵnamespaceSVG();
+    ɵɵelement(0, "svg", 23);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(2);
+    ɵɵclassMap(ctx_r0.cx("lastIcon"));
+  }
+}
+function Paginator_button_11_span_2_1_ng_template_0_Template(rf, ctx) {
+}
+function Paginator_button_11_span_2_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_button_11_span_2_1_ng_template_0_Template, 0, 0, "ng-template");
+  }
+}
+function Paginator_button_11_span_2_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "span");
+    ɵɵtemplate(1, Paginator_button_11_span_2_1_Template, 1, 0, null, 13);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(2);
+    ɵɵclassMap(ctx_r0.cx("lastIcon"));
+    ɵɵadvance();
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.lastPageLinkIconTemplate || ctx_r0._lastPageLinkIconTemplate);
+  }
+}
+function Paginator_button_11_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r7 = ɵɵgetCurrentView();
+    ɵɵelementStart(0, "button", 2);
+    ɵɵlistener("click", function Paginator_button_11_Template_button_click_0_listener($event) {
+      ɵɵrestoreView(_r7);
+      const ctx_r0 = ɵɵnextContext();
+      return ɵɵresetView(ctx_r0.changePageToLast($event));
+    });
+    ɵɵtemplate(1, Paginator_button_11__svg_svg_1_Template, 1, 2, "svg", 22)(2, Paginator_button_11_span_2_Template, 2, 3, "span", 0);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("last"));
+    ɵɵproperty("disabled", ctx_r0.isLastPage() || ctx_r0.empty());
+    ɵɵattribute("aria-label", ctx_r0.getAriaLabel("lastPageLabel"));
+    ɵɵadvance();
+    ɵɵproperty("ngIf", !ctx_r0.lastPageLinkIconTemplate && !ctx_r0._lastPageLinkIconTemplate);
+    ɵɵadvance();
+    ɵɵproperty("ngIf", ctx_r0.lastPageLinkIconTemplate || ctx_r0._lastPageLinkIconTemplate);
+  }
+}
+function Paginator_p_inputnumber_12_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r8 = ɵɵgetCurrentView();
+    ɵɵelementStart(0, "p-inputnumber", 24);
+    ɵɵlistener("ngModelChange", function Paginator_p_inputnumber_12_Template_p_inputnumber_ngModelChange_0_listener($event) {
+      ɵɵrestoreView(_r8);
+      const ctx_r0 = ɵɵnextContext();
+      return ɵɵresetView(ctx_r0.changePage($event - 1));
+    });
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("pcJumpToPageInput"));
+    ɵɵproperty("ngModel", ctx_r0.currentPage())("disabled", ctx_r0.empty());
+  }
+}
+function Paginator_p_select_13_ng_container_1_ng_template_1_ng_container_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainer(0);
+  }
+}
+function Paginator_p_select_13_ng_container_1_ng_template_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_p_select_13_ng_container_1_ng_template_1_ng_container_0_Template, 1, 0, "ng-container", 9);
+  }
+  if (rf & 2) {
+    const item_r10 = ctx.$implicit;
+    const ctx_r0 = ɵɵnextContext(3);
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.dropdownItemTemplate)("ngTemplateOutletContext", ɵɵpureFunction1(2, _c5, item_r10));
+  }
+}
+function Paginator_p_select_13_ng_container_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainerStart(0);
+    ɵɵtemplate(1, Paginator_p_select_13_ng_container_1_ng_template_1_Template, 1, 4, "ng-template", 19);
+    ɵɵelementContainerEnd();
+  }
+}
+function Paginator_p_select_13_2_ng_template_0_ng_container_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainer(0);
+  }
+}
+function Paginator_p_select_13_2_ng_template_0_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_p_select_13_2_ng_template_0_ng_container_0_Template, 1, 0, "ng-container", 13);
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext(3);
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.dropdownIconTemplate || ctx_r0._dropdownIconTemplate);
+  }
+}
+function Paginator_p_select_13_2_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵtemplate(0, Paginator_p_select_13_2_ng_template_0_Template, 1, 1, "ng-template", 20);
+  }
+}
+function Paginator_p_select_13_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r9 = ɵɵgetCurrentView();
+    ɵɵelementStart(0, "p-select", 25);
+    ɵɵtwoWayListener("ngModelChange", function Paginator_p_select_13_Template_p_select_ngModelChange_0_listener($event) {
+      ɵɵrestoreView(_r9);
+      const ctx_r0 = ɵɵnextContext();
+      ɵɵtwoWayBindingSet(ctx_r0.rows, $event) || (ctx_r0.rows = $event);
+      return ɵɵresetView($event);
+    });
+    ɵɵlistener("onChange", function Paginator_p_select_13_Template_p_select_onChange_0_listener($event) {
+      ɵɵrestoreView(_r9);
+      const ctx_r0 = ɵɵnextContext();
+      return ɵɵresetView(ctx_r0.onRppChange($event));
+    });
+    ɵɵtemplate(1, Paginator_p_select_13_ng_container_1_Template, 2, 0, "ng-container", 18)(2, Paginator_p_select_13_2_Template, 1, 0, null, 18);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵproperty("options", ctx_r0.rowsPerPageItems);
+    ɵɵtwoWayProperty("ngModel", ctx_r0.rows);
+    ɵɵproperty("styleClass", ctx_r0.cx("pcRowPerPageDropdown"))("disabled", ctx_r0.empty())("appendTo", ctx_r0.dropdownAppendTo || ctx_r0.$appendTo())("scrollHeight", ctx_r0.dropdownScrollHeight)("ariaLabel", ctx_r0.getAriaLabel("rowsPerPageLabel"));
+    ɵɵadvance();
+    ɵɵproperty("ngIf", ctx_r0.dropdownItemTemplate);
+    ɵɵadvance();
+    ɵɵproperty("ngIf", ctx_r0.dropdownIconTemplate || ctx_r0._dropdownIconTemplate);
+  }
+}
+function Paginator_div_14_ng_container_1_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementContainer(0);
+  }
+}
+function Paginator_div_14_Template(rf, ctx) {
+  if (rf & 1) {
+    ɵɵelementStart(0, "div");
+    ɵɵtemplate(1, Paginator_div_14_ng_container_1_Template, 1, 0, "ng-container", 9);
+    ɵɵelementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = ɵɵnextContext();
+    ɵɵclassMap(ctx_r0.cx("contentEnd"));
+    ɵɵattribute("data-pc-section", "end");
+    ɵɵadvance();
+    ɵɵproperty("ngTemplateOutlet", ctx_r0.templateRight)("ngTemplateOutletContext", ɵɵpureFunction1(5, _c5, ctx_r0.paginatorState));
+  }
+}
+var classes = {
+  paginator: ({
+    instance
+  }) => ["p-paginator p-component"],
+  content: "p-paginator-content",
+  contentStart: "p-paginator-content-start",
+  contentEnd: "p-paginator-content-end",
+  first: ({
+    instance
+  }) => ["p-paginator-first", {
+    "p-disabled": instance.isFirstPage() || instance.empty()
+  }],
+  firstIcon: "p-paginator-first-icon",
+  prev: ({
+    instance
+  }) => ["p-paginator-prev", {
+    "p-disabled": instance.isFirstPage() || instance.empty()
+  }],
+  prevIcon: "p-paginator-prev-icon",
+  next: ({
+    instance
+  }) => ["p-paginator-next", {
+    "p-disabled": instance.isLastPage() || instance.empty()
+  }],
+  nextIcon: "p-paginator-next-icon",
+  last: ({
+    instance
+  }) => ["p-paginator-last", {
+    "p-disabled": instance.isLastPage() || instance.empty()
+  }],
+  lastIcon: "p-paginator-last-icon",
+  pages: "p-paginator-pages",
+  page: ({
+    instance,
+    pageLink
+  }) => ["p-paginator-page", {
+    "p-paginator-page-selected": pageLink - 1 == instance.getPage()
+  }],
+  current: "p-paginator-current",
+  pcRowPerPageDropdown: "p-paginator-rpp-dropdown",
+  pcJumpToPageDropdown: "p-paginator-jtp-dropdown",
+  pcJumpToPageInput: "p-paginator-jtp-input"
+};
+var PaginatorStyle = class _PaginatorStyle extends BaseStyle {
+  name = "paginator";
+  theme = style2;
+  classes = classes;
+  static ɵfac = /* @__PURE__ */ (() => {
+    let ɵPaginatorStyle_BaseFactory;
+    return function PaginatorStyle_Factory(__ngFactoryType__) {
+      return (ɵPaginatorStyle_BaseFactory || (ɵPaginatorStyle_BaseFactory = ɵɵgetInheritedFactory(_PaginatorStyle)))(__ngFactoryType__ || _PaginatorStyle);
+    };
+  })();
+  static ɵprov = ɵɵdefineInjectable({
+    token: _PaginatorStyle,
+    factory: _PaginatorStyle.ɵfac
+  });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(PaginatorStyle, [{
+    type: Injectable
+  }], null, null);
+})();
+var PaginatorClasses;
+(function(PaginatorClasses2) {
+  PaginatorClasses2["paginator"] = "p-paginator";
+  PaginatorClasses2["contentStart"] = "p-paginator-content-start";
+  PaginatorClasses2["contentEnd"] = "p-paginator-content-end";
+  PaginatorClasses2["first"] = "p-paginator-first";
+  PaginatorClasses2["firstIcon"] = "p-paginator-first-icon";
+  PaginatorClasses2["prev"] = "p-paginator-prev";
+  PaginatorClasses2["prevIcon"] = "p-paginator-prev-icon";
+  PaginatorClasses2["next"] = "p-paginator-next";
+  PaginatorClasses2["nextIcon"] = "p-paginator-next-icon";
+  PaginatorClasses2["last"] = "p-paginator-last";
+  PaginatorClasses2["lastIcon"] = "p-paginator-last-icon";
+  PaginatorClasses2["pages"] = "p-paginator-pages";
+  PaginatorClasses2["page"] = "p-paginator-page";
+  PaginatorClasses2["current"] = "p-paginator-current";
+  PaginatorClasses2["pcRowPerPageDropdown"] = "p-paginator-rpp-dropdown";
+  PaginatorClasses2["pcJumpToPageDropdown"] = "p-paginator-jtp-dropdown";
+  PaginatorClasses2["pcJumpToPageInput"] = "p-paginator-jtp-input";
+})(PaginatorClasses || (PaginatorClasses = {}));
+var Paginator = class _Paginator extends BaseComponent {
+  /**
+   * Number of page links to display.
+   * @group Props
+   */
+  pageLinkSize = 5;
+  /**
+   * Style class of the component.
+   * @deprecated since v20.0.0, use `class` instead.
+   * @group Props
+   */
+  styleClass;
+  /**
+   * Whether to show it even there is only one page.
+   * @group Props
+   */
+  alwaysShow = true;
+  /**
+   * Target element to attach the dropdown overlay, valid values are "body" or a local ng-template variable of another element (note: use binding with brackets for template variables, e.g. [appendTo]="mydiv" for a div element having #mydiv as variable name).
+   * @deprecated since v20.0.0. Use `appendTo` instead.
+   * @group Props
+   */
+  dropdownAppendTo;
+  /**
+   * Template instance to inject into the left side of the paginator.
+   * @param {PaginatorState} context - Paginator state.
+   * @group Props
+   */
+  templateLeft;
+  /**
+   * Template instance to inject into the right side of the paginator.
+   * @param {PaginatorState} context - Paginator state.
+   * @group Props
+   */
+  templateRight;
+  /**
+   * Dropdown height of the viewport in pixels, a scrollbar is defined if height of list exceeds this value.
+   * @group Props
+   */
+  dropdownScrollHeight = "200px";
+  /**
+   * Template of the current page report element. Available placeholders are {currentPage},{totalPages},{rows},{first},{last} and {totalRecords}
+   * @group Props
+   */
+  currentPageReportTemplate = "{currentPage} of {totalPages}";
+  /**
+   * Whether to display current page report.
+   * @group Props
+   */
+  showCurrentPageReport;
+  /**
+   * When enabled, icons are displayed on paginator to go first and last page.
+   * @group Props
+   */
+  showFirstLastIcon = true;
+  /**
+   * Number of total records.
+   * @group Props
+   */
+  totalRecords = 0;
+  /**
+   * Data count to display per page.
+   * @group Props
+   */
+  rows = 0;
+  /**
+   * Array of integer/object values to display inside rows per page dropdown. A object that have 'showAll' key can be added to it to show all data. Exp; [10,20,30,{showAll:'All'}]
+   * @group Props
+   */
+  rowsPerPageOptions;
+  /**
+   * Whether to display a dropdown to navigate to any page.
+   * @group Props
+   */
+  showJumpToPageDropdown;
+  /**
+   * Whether to display a input to navigate to any page.
+   * @group Props
+   */
+  showJumpToPageInput;
+  /**
+   * Template instance to inject into the jump to page dropdown item inside in the paginator.
+   * @param {Object} context - item instance.
+   * @group Props
+   */
+  jumpToPageItemTemplate;
+  /**
+   * Whether to show page links.
+   * @group Props
+   */
+  showPageLinks = true;
+  /**
+   * Locale to be used in formatting.
+   * @group Props
+   */
+  locale;
+  /**
+   * Template instance to inject into the rows per page dropdown item inside in the paginator.
+   * @param {Object} context - item instance.
+   * @group Props
+   */
+  dropdownItemTemplate;
+  /**
+   * Zero-relative number of the first row to be displayed.
+   * @group Props
+   */
+  get first() {
+    return this._first;
+  }
+  set first(val) {
+    this._first = val;
+  }
+  /**
+   * Target element to attach the overlay, valid values are "body" or a local ng-template variable of another element (note: use binding with brackets for template variables, e.g. [appendTo]="mydiv" for a div element having #mydiv as variable name).
+   * @defaultValue 'self'
+   * @group Props
+   */
+  appendTo = input(void 0, ...ngDevMode ? [{
+    debugName: "appendTo"
+  }] : []);
+  /**
+   * Callback to invoke when page changes, the event object contains information about the new state.
+   * @param {PaginatorState} event - Paginator state.
+   * @group Emits
+   */
+  onPageChange = new EventEmitter();
+  /**
+   * Template for the dropdown icon.
+   * @group Templates
+   */
+  dropdownIconTemplate;
+  /**
+   * Template for the first page link icon.
+   * @group Templates
+   */
+  firstPageLinkIconTemplate;
+  /**
+   * Template for the previous page link icon.
+   * @group Templates
+   */
+  previousPageLinkIconTemplate;
+  /**
+   * Template for the last page link icon.
+   * @group Templates
+   */
+  lastPageLinkIconTemplate;
+  /**
+   * Template for the next page link icon.
+   * @group Templates
+   */
+  nextPageLinkIconTemplate;
+  templates;
+  _dropdownIconTemplate;
+  _firstPageLinkIconTemplate;
+  _previousPageLinkIconTemplate;
+  _lastPageLinkIconTemplate;
+  _nextPageLinkIconTemplate;
+  pageLinks;
+  pageItems;
+  rowsPerPageItems;
+  paginatorState;
+  _first = 0;
+  _page = 0;
+  _componentStyle = inject(PaginatorStyle);
+  $appendTo = computed(() => this.appendTo() || this.config.overlayAppendTo(), ...ngDevMode ? [{
+    debugName: "$appendTo"
+  }] : []);
+  get display() {
+    return this.alwaysShow || this.pageLinks && this.pageLinks.length > 1 ? null : "none";
+  }
+  constructor() {
+    super();
+  }
+  ngOnInit() {
+    super.ngOnInit();
+    this.updatePaginatorState();
+  }
+  ngAfterContentInit() {
+    this.templates.forEach((item) => {
+      switch (item.getType()) {
+        case "dropdownicon":
+          this._dropdownIconTemplate = item.template;
+          break;
+        case "firstpagelinkicon":
+          this._firstPageLinkIconTemplate = item.template;
+          break;
+        case "previouspagelinkicon":
+          this._previousPageLinkIconTemplate = item.template;
+          break;
+        case "lastpagelinkicon":
+          this._lastPageLinkIconTemplate = item.template;
+          break;
+        case "nextpagelinkicon":
+          this._nextPageLinkIconTemplate = item.template;
+          break;
+      }
+    });
+  }
+  getAriaLabel(labelType) {
+    return this.config.translation.aria ? this.config.translation.aria[labelType] : void 0;
+  }
+  getPageAriaLabel(value) {
+    return this.config.translation.aria ? this.config.translation.aria.pageLabel.replace(/{page}/g, `${value}`) : void 0;
+  }
+  getLocalization(digit) {
+    const numerals = [...new Intl.NumberFormat(this.locale, {
+      useGrouping: false
+    }).format(9876543210)].reverse();
+    const index = new Map(numerals.map((d, i) => [i, d]));
+    if (digit > 9) {
+      const numbers = String(digit).split("");
+      return numbers.map((number) => index.get(Number(number))).join("");
+    } else {
+      return index.get(digit);
+    }
+  }
+  ngOnChanges(simpleChange) {
+    super.ngOnChanges(simpleChange);
+    if (simpleChange.totalRecords) {
+      this.updatePageLinks();
+      this.updatePaginatorState();
+      this.updateFirst();
+      this.updateRowsPerPageOptions();
+    }
+    if (simpleChange.first) {
+      this._first = simpleChange.first.currentValue;
+      this.updatePageLinks();
+      this.updatePaginatorState();
+    }
+    if (simpleChange.rows) {
+      this.updatePageLinks();
+      this.updatePaginatorState();
+    }
+    if (simpleChange.rowsPerPageOptions) {
+      this.updateRowsPerPageOptions();
+    }
+    if (simpleChange.pageLinkSize) {
+      this.updatePageLinks();
+    }
+  }
+  updateRowsPerPageOptions() {
+    if (this.rowsPerPageOptions) {
+      this.rowsPerPageItems = [];
+      let showAllItem = null;
+      for (let opt of this.rowsPerPageOptions) {
+        if (typeof opt == "object" && opt["showAll"]) {
+          showAllItem = {
+            label: opt["showAll"],
+            value: this.totalRecords
+          };
+        } else {
+          this.rowsPerPageItems.push({
+            label: String(this.getLocalization(opt)),
+            value: opt
+          });
+        }
+      }
+      if (showAllItem) {
+        this.rowsPerPageItems.push(showAllItem);
+      }
+    }
+  }
+  isFirstPage() {
+    return this.getPage() === 0;
+  }
+  isLastPage() {
+    return this.getPage() === this.getPageCount() - 1;
+  }
+  getPageCount() {
+    return Math.ceil(this.totalRecords / this.rows);
+  }
+  calculatePageLinkBoundaries() {
+    let numberOfPages = this.getPageCount(), visiblePages = Math.min(this.pageLinkSize, numberOfPages);
+    let start = Math.max(0, Math.ceil(this.getPage() - visiblePages / 2)), end = Math.min(numberOfPages - 1, start + visiblePages - 1);
+    var delta = this.pageLinkSize - (end - start + 1);
+    start = Math.max(0, start - delta);
+    return [start, end];
+  }
+  updatePageLinks() {
+    this.pageLinks = [];
+    let boundaries = this.calculatePageLinkBoundaries(), start = boundaries[0], end = boundaries[1];
+    for (let i = start; i <= end; i++) {
+      this.pageLinks.push(i + 1);
+    }
+    if (this.showJumpToPageDropdown) {
+      this.pageItems = [];
+      for (let i = 0; i < this.getPageCount(); i++) {
+        this.pageItems.push({
+          label: String(i + 1),
+          value: i
+        });
+      }
+    }
+  }
+  changePage(p) {
+    var pc = this.getPageCount();
+    if (p >= 0 && p < pc) {
+      this._first = this.rows * p;
+      var state = {
+        page: p,
+        first: this.first,
+        rows: this.rows,
+        pageCount: pc
+      };
+      this.updatePageLinks();
+      this.onPageChange.emit(state);
+      this.updatePaginatorState();
+    }
+  }
+  updateFirst() {
+    const page = this.getPage();
+    if (page > 0 && this.totalRecords && this.first >= this.totalRecords) {
+      Promise.resolve(null).then(() => this.changePage(page - 1));
+    }
+  }
+  getPage() {
+    return Math.floor(this.first / this.rows);
+  }
+  changePageToFirst(event) {
+    if (!this.isFirstPage()) {
+      this.changePage(0);
+    }
+    event.preventDefault();
+  }
+  changePageToPrev(event) {
+    this.changePage(this.getPage() - 1);
+    event.preventDefault();
+  }
+  changePageToNext(event) {
+    this.changePage(this.getPage() + 1);
+    event.preventDefault();
+  }
+  changePageToLast(event) {
+    if (!this.isLastPage()) {
+      this.changePage(this.getPageCount() - 1);
+    }
+    event.preventDefault();
+  }
+  onPageLinkClick(event, page) {
+    this.changePage(page);
+    event.preventDefault();
+  }
+  onRppChange(event) {
+    this.changePage(this.getPage());
+  }
+  onPageDropdownChange(event) {
+    this.changePage(event.value);
+  }
+  updatePaginatorState() {
+    this.paginatorState = {
+      page: this.getPage(),
+      pageCount: this.getPageCount(),
+      rows: this.rows,
+      first: this.first,
+      totalRecords: this.totalRecords
+    };
+  }
+  empty() {
+    return this.getPageCount() === 0;
+  }
+  currentPage() {
+    return this.getPageCount() > 0 ? this.getPage() + 1 : 0;
+  }
+  get currentPageReport() {
+    return this.currentPageReportTemplate.replace("{currentPage}", String(this.currentPage())).replace("{totalPages}", String(this.getPageCount())).replace("{first}", String(this.totalRecords > 0 ? this._first + 1 : 0)).replace("{last}", String(Math.min(this._first + this.rows, this.totalRecords))).replace("{rows}", String(this.rows)).replace("{totalRecords}", String(this.totalRecords));
+  }
+  static ɵfac = function Paginator_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _Paginator)();
+  };
+  static ɵcmp = ɵɵdefineComponent({
+    type: _Paginator,
+    selectors: [["p-paginator"]],
+    contentQueries: function Paginator_ContentQueries(rf, ctx, dirIndex) {
+      if (rf & 1) {
+        ɵɵcontentQuery(dirIndex, _c02, 4);
+        ɵɵcontentQuery(dirIndex, _c1, 4);
+        ɵɵcontentQuery(dirIndex, _c2, 4);
+        ɵɵcontentQuery(dirIndex, _c3, 4);
+        ɵɵcontentQuery(dirIndex, _c4, 4);
+        ɵɵcontentQuery(dirIndex, PrimeTemplate, 4);
+      }
+      if (rf & 2) {
+        let _t;
+        ɵɵqueryRefresh(_t = ɵɵloadQuery()) && (ctx.dropdownIconTemplate = _t.first);
+        ɵɵqueryRefresh(_t = ɵɵloadQuery()) && (ctx.firstPageLinkIconTemplate = _t.first);
+        ɵɵqueryRefresh(_t = ɵɵloadQuery()) && (ctx.previousPageLinkIconTemplate = _t.first);
+        ɵɵqueryRefresh(_t = ɵɵloadQuery()) && (ctx.lastPageLinkIconTemplate = _t.first);
+        ɵɵqueryRefresh(_t = ɵɵloadQuery()) && (ctx.nextPageLinkIconTemplate = _t.first);
+        ɵɵqueryRefresh(_t = ɵɵloadQuery()) && (ctx.templates = _t);
+      }
+    },
+    hostVars: 6,
+    hostBindings: function Paginator_HostBindings(rf, ctx) {
+      if (rf & 2) {
+        ɵɵattribute("data-pc-name", "paginator")("data-pc-section", "root");
+        ɵɵclassMap(ctx.cn(ctx.cx("paginator"), ctx.styleClass));
+        ɵɵstyleProp("display", ctx.display);
+      }
+    },
+    inputs: {
+      pageLinkSize: [2, "pageLinkSize", "pageLinkSize", numberAttribute],
+      styleClass: "styleClass",
+      alwaysShow: [2, "alwaysShow", "alwaysShow", booleanAttribute],
+      dropdownAppendTo: "dropdownAppendTo",
+      templateLeft: "templateLeft",
+      templateRight: "templateRight",
+      dropdownScrollHeight: "dropdownScrollHeight",
+      currentPageReportTemplate: "currentPageReportTemplate",
+      showCurrentPageReport: [2, "showCurrentPageReport", "showCurrentPageReport", booleanAttribute],
+      showFirstLastIcon: [2, "showFirstLastIcon", "showFirstLastIcon", booleanAttribute],
+      totalRecords: [2, "totalRecords", "totalRecords", numberAttribute],
+      rows: [2, "rows", "rows", numberAttribute],
+      rowsPerPageOptions: "rowsPerPageOptions",
+      showJumpToPageDropdown: [2, "showJumpToPageDropdown", "showJumpToPageDropdown", booleanAttribute],
+      showJumpToPageInput: [2, "showJumpToPageInput", "showJumpToPageInput", booleanAttribute],
+      jumpToPageItemTemplate: "jumpToPageItemTemplate",
+      showPageLinks: [2, "showPageLinks", "showPageLinks", booleanAttribute],
+      locale: "locale",
+      dropdownItemTemplate: "dropdownItemTemplate",
+      first: "first",
+      appendTo: [1, "appendTo"]
+    },
+    outputs: {
+      onPageChange: "onPageChange"
+    },
+    features: [ɵɵProvidersFeature([PaginatorStyle]), ɵɵInheritDefinitionFeature, ɵɵNgOnChangesFeature],
+    decls: 15,
+    vars: 21,
+    consts: [[3, "class", 4, "ngIf"], ["type", "button", "pRipple", "", 3, "class", "click", 4, "ngIf"], ["type", "button", "pRipple", "", 3, "click", "disabled"], ["data-p-icon", "angle-left", 3, "class", 4, "ngIf"], [3, "options", "ngModel", "disabled", "styleClass", "appendTo", "scrollHeight", "onChange", 4, "ngIf"], ["data-p-icon", "angle-right", 3, "class", 4, "ngIf"], ["type", "button", "pRipple", "", 3, "disabled", "class", "click", 4, "ngIf"], [3, "ngModel", "class", "disabled", "ngModelChange", 4, "ngIf"], [3, "options", "ngModel", "styleClass", "disabled", "appendTo", "scrollHeight", "ariaLabel", "ngModelChange", "onChange", 4, "ngIf"], [4, "ngTemplateOutlet", "ngTemplateOutletContext"], ["type", "button", "pRipple", "", 3, "click"], ["data-p-icon", "angle-double-left", 3, "class", 4, "ngIf"], ["data-p-icon", "angle-double-left"], [4, "ngTemplateOutlet"], ["data-p-icon", "angle-left"], ["type", "button", "pRipple", "", 3, "class", "click", 4, "ngFor", "ngForOf"], [3, "onChange", "options", "ngModel", "disabled", "styleClass", "appendTo", "scrollHeight"], ["pTemplate", "selectedItem"], [4, "ngIf"], ["pTemplate", "item"], ["pTemplate", "dropdownicon"], ["data-p-icon", "angle-right"], ["data-p-icon", "angle-double-right", 3, "class", 4, "ngIf"], ["data-p-icon", "angle-double-right"], [3, "ngModelChange", "ngModel", "disabled"], [3, "ngModelChange", "onChange", "options", "ngModel", "styleClass", "disabled", "appendTo", "scrollHeight", "ariaLabel"]],
+    template: function Paginator_Template(rf, ctx) {
+      if (rf & 1) {
+        ɵɵtemplate(0, Paginator_div_0_Template, 2, 7, "div", 0)(1, Paginator_span_1_Template, 2, 3, "span", 0)(2, Paginator_button_2_Template, 3, 5, "button", 1);
+        ɵɵelementStart(3, "button", 2);
+        ɵɵlistener("click", function Paginator_Template_button_click_3_listener($event) {
+          return ctx.changePageToPrev($event);
+        });
+        ɵɵtemplate(4, Paginator__svg_svg_4_Template, 1, 2, "svg", 3)(5, Paginator_span_5_Template, 2, 3, "span", 0);
+        ɵɵelementEnd();
+        ɵɵtemplate(6, Paginator_span_6_Template, 2, 3, "span", 0)(7, Paginator_p_select_7_Template, 4, 9, "p-select", 4);
+        ɵɵelementStart(8, "button", 2);
+        ɵɵlistener("click", function Paginator_Template_button_click_8_listener($event) {
+          return ctx.changePageToNext($event);
+        });
+        ɵɵtemplate(9, Paginator__svg_svg_9_Template, 1, 2, "svg", 5)(10, Paginator_span_10_Template, 2, 3, "span", 0);
+        ɵɵelementEnd();
+        ɵɵtemplate(11, Paginator_button_11_Template, 3, 6, "button", 6)(12, Paginator_p_inputnumber_12_Template, 1, 4, "p-inputnumber", 7)(13, Paginator_p_select_13_Template, 3, 9, "p-select", 8)(14, Paginator_div_14_Template, 2, 7, "div", 0);
+      }
+      if (rf & 2) {
+        ɵɵproperty("ngIf", ctx.templateLeft);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.showCurrentPageReport);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.showFirstLastIcon);
+        ɵɵadvance();
+        ɵɵclassMap(ctx.cx("prev"));
+        ɵɵproperty("disabled", ctx.isFirstPage() || ctx.empty());
+        ɵɵattribute("aria-label", ctx.getAriaLabel("prevPageLabel"));
+        ɵɵadvance();
+        ɵɵproperty("ngIf", !ctx.previousPageLinkIconTemplate && !ctx._previousPageLinkIconTemplate);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.previousPageLinkIconTemplate || ctx._previousPageLinkIconTemplate);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.showPageLinks);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.showJumpToPageDropdown);
+        ɵɵadvance();
+        ɵɵclassMap(ctx.cx("next"));
+        ɵɵproperty("disabled", ctx.isLastPage() || ctx.empty());
+        ɵɵattribute("aria-label", ctx.getAriaLabel("nextPageLabel"));
+        ɵɵadvance();
+        ɵɵproperty("ngIf", !ctx.nextPageLinkIconTemplate && !ctx._nextPageLinkIconTemplate);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.nextPageLinkIconTemplate || ctx._nextPageLinkIconTemplate);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.showFirstLastIcon);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.showJumpToPageInput);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.rowsPerPageOptions);
+        ɵɵadvance();
+        ɵɵproperty("ngIf", ctx.templateRight);
+      }
+    },
+    dependencies: [CommonModule, NgForOf, NgIf, NgTemplateOutlet, Select, InputNumber, FormsModule, NgControlStatus, NgModel, Ripple, AngleDoubleLeftIcon, AngleDoubleRightIcon, AngleLeftIcon, AngleRightIcon, SharedModule, PrimeTemplate],
+    encapsulation: 2,
+    changeDetection: 0
+  });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(Paginator, [{
+    type: Component,
+    args: [{
+      selector: "p-paginator",
+      standalone: true,
+      imports: [CommonModule, Select, InputNumber, FormsModule, Ripple, AngleDoubleLeftIcon, AngleDoubleRightIcon, AngleLeftIcon, AngleRightIcon, SharedModule],
+      template: `
+        <div [class]="cx('contentStart')" *ngIf="templateLeft" [attr.data-pc-section]="'start'">
+            <ng-container *ngTemplateOutlet="templateLeft; context: { $implicit: paginatorState }"></ng-container>
+        </div>
+        <span [class]="cx('current')" *ngIf="showCurrentPageReport">{{ currentPageReport }}</span>
+        <button *ngIf="showFirstLastIcon" type="button" (click)="changePageToFirst($event)" pRipple [class]="cx('first')" [attr.aria-label]="getAriaLabel('firstPageLabel')">
+            <svg data-p-icon="angle-double-left" *ngIf="!firstPageLinkIconTemplate && !_firstPageLinkIconTemplate" [class]="cx('firstIcon')" />
+            <span [class]="cx('firstIcon')" *ngIf="firstPageLinkIconTemplate || _firstPageLinkIconTemplate">
+                <ng-template *ngTemplateOutlet="firstPageLinkIconTemplate || _firstPageLinkIconTemplate"></ng-template>
+            </span>
+        </button>
+        <button type="button" [disabled]="isFirstPage() || empty()" (click)="changePageToPrev($event)" pRipple [class]="cx('prev')" [attr.aria-label]="getAriaLabel('prevPageLabel')">
+            <svg data-p-icon="angle-left" *ngIf="!previousPageLinkIconTemplate && !_previousPageLinkIconTemplate" [class]="cx('prevIcon')" />
+            <span [class]="cx('prevIcon')" *ngIf="previousPageLinkIconTemplate || _previousPageLinkIconTemplate">
+                <ng-template *ngTemplateOutlet="previousPageLinkIconTemplate || _previousPageLinkIconTemplate"></ng-template>
+            </span>
+        </button>
+        <span [class]="cx('pages')" *ngIf="showPageLinks">
+            <button
+                type="button"
+                *ngFor="let pageLink of pageLinks"
+                [class]="cx('page', { pageLink })"
+                [attr.aria-label]="getPageAriaLabel(pageLink)"
+                [attr.aria-current]="pageLink - 1 == getPage() ? 'page' : undefined"
+                (click)="onPageLinkClick($event, pageLink - 1)"
+                pRipple
+            >
+                {{ getLocalization(pageLink) }}
+            </button>
+        </span>
+        <p-select
+            [options]="pageItems"
+            [ngModel]="getPage()"
+            *ngIf="showJumpToPageDropdown"
+            [disabled]="empty()"
+            [attr.aria-label]="getAriaLabel('jumpToPageDropdownLabel')"
+            [styleClass]="cx('pcJumpToPageDropdown')"
+            (onChange)="onPageDropdownChange($event)"
+            [appendTo]="dropdownAppendTo || $appendTo()"
+            [scrollHeight]="dropdownScrollHeight"
+        >
+            <ng-template pTemplate="selectedItem">{{ currentPageReport }}</ng-template>
+            <ng-container *ngIf="jumpToPageItemTemplate">
+                <ng-template let-item pTemplate="item">
+                    <ng-container *ngTemplateOutlet="jumpToPageItemTemplate; context: { $implicit: item }"></ng-container>
+                </ng-template>
+            </ng-container>
+            <ng-template pTemplate="dropdownicon" *ngIf="dropdownIconTemplate || _dropdownIconTemplate">
+                <ng-container *ngTemplateOutlet="dropdownIconTemplate || _dropdownIconTemplate"></ng-container>
+            </ng-template>
+        </p-select>
+        <button type="button" [disabled]="isLastPage() || empty()" (click)="changePageToNext($event)" pRipple [class]="cx('next')" [attr.aria-label]="getAriaLabel('nextPageLabel')">
+            <svg data-p-icon="angle-right" *ngIf="!nextPageLinkIconTemplate && !_nextPageLinkIconTemplate" [class]="cx('nextIcon')" />
+            <span [class]="cx('nextIcon')" *ngIf="nextPageLinkIconTemplate || _nextPageLinkIconTemplate">
+                <ng-template *ngTemplateOutlet="nextPageLinkIconTemplate || _nextPageLinkIconTemplate"></ng-template>
+            </span>
+        </button>
+        <button *ngIf="showFirstLastIcon" type="button" [disabled]="isLastPage() || empty()" (click)="changePageToLast($event)" pRipple [class]="cx('last')" [attr.aria-label]="getAriaLabel('lastPageLabel')">
+            <svg data-p-icon="angle-double-right" *ngIf="!lastPageLinkIconTemplate && !_lastPageLinkIconTemplate" [class]="cx('lastIcon')" />
+            <span [class]="cx('lastIcon')" *ngIf="lastPageLinkIconTemplate || _lastPageLinkIconTemplate">
+                <ng-template *ngTemplateOutlet="lastPageLinkIconTemplate || _lastPageLinkIconTemplate"></ng-template>
+            </span>
+        </button>
+        <p-inputnumber *ngIf="showJumpToPageInput" [ngModel]="currentPage()" [class]="cx('pcJumpToPageInput')" [disabled]="empty()" (ngModelChange)="changePage($event - 1)"></p-inputnumber>
+        <p-select
+            [options]="rowsPerPageItems"
+            [(ngModel)]="rows"
+            *ngIf="rowsPerPageOptions"
+            [styleClass]="cx('pcRowPerPageDropdown')"
+            [disabled]="empty()"
+            (onChange)="onRppChange($event)"
+            [appendTo]="dropdownAppendTo || $appendTo()"
+            [scrollHeight]="dropdownScrollHeight"
+            [ariaLabel]="getAriaLabel('rowsPerPageLabel')"
+        >
+            <ng-container *ngIf="dropdownItemTemplate">
+                <ng-template let-item pTemplate="item">
+                    <ng-container *ngTemplateOutlet="dropdownItemTemplate; context: { $implicit: item }"></ng-container>
+                </ng-template>
+            </ng-container>
+            <ng-template pTemplate="dropdownicon" *ngIf="dropdownIconTemplate || _dropdownIconTemplate">
+                <ng-container *ngTemplateOutlet="dropdownIconTemplate || _dropdownIconTemplate"></ng-container>
+            </ng-template>
+        </p-select>
+        <div [class]="cx('contentEnd')" *ngIf="templateRight" [attr.data-pc-section]="'end'">
+            <ng-container *ngTemplateOutlet="templateRight; context: { $implicit: paginatorState }"></ng-container>
+        </div>
+    `,
+      changeDetection: ChangeDetectionStrategy.OnPush,
+      encapsulation: ViewEncapsulation.None,
+      providers: [PaginatorStyle],
+      host: {
+        "[attr.data-pc-name]": "'paginator'",
+        "[attr.data-pc-section]": "'root'",
+        "[class]": "cn(cx('paginator'), styleClass)"
+      }
+    }]
+  }], () => [], {
+    pageLinkSize: [{
+      type: Input,
+      args: [{
+        transform: numberAttribute
+      }]
+    }],
+    styleClass: [{
+      type: Input
+    }],
+    alwaysShow: [{
+      type: Input,
+      args: [{
+        transform: booleanAttribute
+      }]
+    }],
+    dropdownAppendTo: [{
+      type: Input
+    }],
+    templateLeft: [{
+      type: Input
+    }],
+    templateRight: [{
+      type: Input
+    }],
+    dropdownScrollHeight: [{
+      type: Input
+    }],
+    currentPageReportTemplate: [{
+      type: Input
+    }],
+    showCurrentPageReport: [{
+      type: Input,
+      args: [{
+        transform: booleanAttribute
+      }]
+    }],
+    showFirstLastIcon: [{
+      type: Input,
+      args: [{
+        transform: booleanAttribute
+      }]
+    }],
+    totalRecords: [{
+      type: Input,
+      args: [{
+        transform: numberAttribute
+      }]
+    }],
+    rows: [{
+      type: Input,
+      args: [{
+        transform: numberAttribute
+      }]
+    }],
+    rowsPerPageOptions: [{
+      type: Input
+    }],
+    showJumpToPageDropdown: [{
+      type: Input,
+      args: [{
+        transform: booleanAttribute
+      }]
+    }],
+    showJumpToPageInput: [{
+      type: Input,
+      args: [{
+        transform: booleanAttribute
+      }]
+    }],
+    jumpToPageItemTemplate: [{
+      type: Input
+    }],
+    showPageLinks: [{
+      type: Input,
+      args: [{
+        transform: booleanAttribute
+      }]
+    }],
+    locale: [{
+      type: Input
+    }],
+    dropdownItemTemplate: [{
+      type: Input
+    }],
+    first: [{
+      type: Input
+    }],
+    onPageChange: [{
+      type: Output
+    }],
+    dropdownIconTemplate: [{
+      type: ContentChild,
+      args: ["dropdownicon", {
+        descendants: false
+      }]
+    }],
+    firstPageLinkIconTemplate: [{
+      type: ContentChild,
+      args: ["firstpagelinkicon", {
+        descendants: false
+      }]
+    }],
+    previousPageLinkIconTemplate: [{
+      type: ContentChild,
+      args: ["previouspagelinkicon", {
+        descendants: false
+      }]
+    }],
+    lastPageLinkIconTemplate: [{
+      type: ContentChild,
+      args: ["lastpagelinkicon", {
+        descendants: false
+      }]
+    }],
+    nextPageLinkIconTemplate: [{
+      type: ContentChild,
+      args: ["nextpagelinkicon", {
+        descendants: false
+      }]
+    }],
+    templates: [{
+      type: ContentChildren,
+      args: [PrimeTemplate]
+    }],
+    display: [{
+      type: HostBinding,
+      args: ["style.display"]
+    }]
+  });
+})();
+var PaginatorModule = class _PaginatorModule {
+  static ɵfac = function PaginatorModule_Factory(__ngFactoryType__) {
+    return new (__ngFactoryType__ || _PaginatorModule)();
+  };
+  static ɵmod = ɵɵdefineNgModule({
+    type: _PaginatorModule,
+    imports: [Paginator, SharedModule],
+    exports: [Paginator, SharedModule]
+  });
+  static ɵinj = ɵɵdefineInjector({
+    imports: [Paginator, SharedModule, SharedModule]
+  });
+};
+(() => {
+  (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(PaginatorModule, [{
+    type: NgModule,
+    args: [{
+      imports: [Paginator, SharedModule],
+      exports: [Paginator, SharedModule]
+    }]
+  }], null, null);
+})();
+
 // node_modules/@primeuix/styles/dist/datatable/index.mjs
-var style2 = "\n    .p-datatable {\n        position: relative;\n    }\n\n    .p-datatable-table {\n        border-spacing: 0;\n        border-collapse: separate;\n        width: 100%;\n    }\n\n    .p-datatable-scrollable > .p-datatable-table-container {\n        position: relative;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-thead {\n        inset-block-start: 0;\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-frozen-tbody {\n        position: sticky;\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-tfoot {\n        inset-block-end: 0;\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable .p-datatable-frozen-column {\n        position: sticky;\n        background: dt('datatable.header.cell.background');\n    }\n\n    .p-datatable-scrollable th.p-datatable-frozen-column {\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable > .p-datatable-table-container > .p-datatable-table > .p-datatable-thead,\n    .p-datatable-scrollable > .p-datatable-table-container > .p-virtualscroller > .p-datatable-table > .p-datatable-thead {\n        background: dt('datatable.header.cell.background');\n    }\n\n    .p-datatable-scrollable > .p-datatable-table-container > .p-datatable-table > .p-datatable-tfoot,\n    .p-datatable-scrollable > .p-datatable-table-container > .p-virtualscroller > .p-datatable-table > .p-datatable-tfoot {\n        background: dt('datatable.footer.cell.background');\n    }\n\n    .p-datatable-flex-scrollable {\n        display: flex;\n        flex-direction: column;\n        height: 100%;\n    }\n\n    .p-datatable-flex-scrollable > .p-datatable-table-container {\n        display: flex;\n        flex-direction: column;\n        flex: 1;\n        height: 100%;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-tbody > .p-datatable-row-group-header {\n        position: sticky;\n        z-index: 1;\n    }\n\n    .p-datatable-resizable-table > .p-datatable-thead > tr > th,\n    .p-datatable-resizable-table > .p-datatable-tfoot > tr > td,\n    .p-datatable-resizable-table > .p-datatable-tbody > tr > td {\n        overflow: hidden;\n        white-space: nowrap;\n    }\n\n    .p-datatable-resizable-table > .p-datatable-thead > tr > th.p-datatable-resizable-column:not(.p-datatable-frozen-column) {\n        background-clip: padding-box;\n        position: relative;\n    }\n\n    .p-datatable-resizable-table-fit > .p-datatable-thead > tr > th.p-datatable-resizable-column:last-child .p-datatable-column-resizer {\n        display: none;\n    }\n\n    .p-datatable-column-resizer {\n        display: block;\n        position: absolute;\n        inset-block-start: 0;\n        inset-inline-end: 0;\n        margin: 0;\n        width: dt('datatable.column.resizer.width');\n        height: 100%;\n        padding: 0;\n        cursor: col-resize;\n        border: 1px solid transparent;\n    }\n\n    .p-datatable-column-header-content {\n        display: flex;\n        align-items: center;\n        gap: dt('datatable.header.cell.gap');\n    }\n\n    .p-datatable-column-resize-indicator {\n        width: dt('datatable.resize.indicator.width');\n        position: absolute;\n        z-index: 10;\n        display: none;\n        background: dt('datatable.resize.indicator.color');\n    }\n\n    .p-datatable-row-reorder-indicator-up,\n    .p-datatable-row-reorder-indicator-down {\n        position: absolute;\n        display: none;\n    }\n\n    .p-datatable-reorderable-column,\n    .p-datatable-reorderable-row-handle {\n        cursor: move;\n    }\n\n    .p-datatable-mask {\n        position: absolute;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        z-index: 2;\n    }\n\n    .p-datatable-inline-filter {\n        display: flex;\n        align-items: center;\n        width: 100%;\n        gap: dt('datatable.filter.inline.gap');\n    }\n\n    .p-datatable-inline-filter .p-datatable-filter-element-container {\n        flex: 1 1 auto;\n        width: 1%;\n    }\n\n    .p-datatable-filter-overlay {\n        background: dt('datatable.filter.overlay.select.background');\n        color: dt('datatable.filter.overlay.select.color');\n        border: 1px solid dt('datatable.filter.overlay.select.border.color');\n        border-radius: dt('datatable.filter.overlay.select.border.radius');\n        box-shadow: dt('datatable.filter.overlay.select.shadow');\n        min-width: 12.5rem;\n    }\n\n    .p-datatable-filter-constraint-list {\n        margin: 0;\n        list-style: none;\n        display: flex;\n        flex-direction: column;\n        padding: dt('datatable.filter.constraint.list.padding');\n        gap: dt('datatable.filter.constraint.list.gap');\n    }\n\n    .p-datatable-filter-constraint {\n        padding: dt('datatable.filter.constraint.padding');\n        color: dt('datatable.filter.constraint.color');\n        border-radius: dt('datatable.filter.constraint.border.radius');\n        cursor: pointer;\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n    }\n\n    .p-datatable-filter-constraint-selected {\n        background: dt('datatable.filter.constraint.selected.background');\n        color: dt('datatable.filter.constraint.selected.color');\n    }\n\n    .p-datatable-filter-constraint:not(.p-datatable-filter-constraint-selected):not(.p-disabled):hover {\n        background: dt('datatable.filter.constraint.focus.background');\n        color: dt('datatable.filter.constraint.focus.color');\n    }\n\n    .p-datatable-filter-constraint:focus-visible {\n        outline: 0 none;\n        background: dt('datatable.filter.constraint.focus.background');\n        color: dt('datatable.filter.constraint.focus.color');\n    }\n\n    .p-datatable-filter-constraint-selected:focus-visible {\n        outline: 0 none;\n        background: dt('datatable.filter.constraint.selected.focus.background');\n        color: dt('datatable.filter.constraint.selected.focus.color');\n    }\n\n    .p-datatable-filter-constraint-separator {\n        border-block-start: 1px solid dt('datatable.filter.constraint.separator.border.color');\n    }\n\n    .p-datatable-popover-filter {\n        display: inline-flex;\n        margin-inline-start: auto;\n    }\n\n    .p-datatable-filter-overlay-popover {\n        background: dt('datatable.filter.overlay.popover.background');\n        color: dt('datatable.filter.overlay.popover.color');\n        border: 1px solid dt('datatable.filter.overlay.popover.border.color');\n        border-radius: dt('datatable.filter.overlay.popover.border.radius');\n        box-shadow: dt('datatable.filter.overlay.popover.shadow');\n        min-width: 12.5rem;\n        padding: dt('datatable.filter.overlay.popover.padding');\n        display: flex;\n        flex-direction: column;\n        gap: dt('datatable.filter.overlay.popover.gap');\n    }\n\n    .p-datatable-filter-operator-dropdown {\n        width: 100%;\n    }\n\n    .p-datatable-filter-rule-list,\n    .p-datatable-filter-rule {\n        display: flex;\n        flex-direction: column;\n        gap: dt('datatable.filter.overlay.popover.gap');\n    }\n\n    .p-datatable-filter-rule {\n        border-block-end: 1px solid dt('datatable.filter.rule.border.color');\n        padding-bottom: dt('datatable.filter.overlay.popover.gap');\n    }\n\n    .p-datatable-filter-rule:last-child {\n        border-block-end: 0 none;\n        padding-bottom: 0;\n    }\n\n    .p-datatable-filter-add-rule-button {\n        width: 100%;\n    }\n\n    .p-datatable-filter-remove-rule-button {\n        width: 100%;\n    }\n\n    .p-datatable-filter-buttonbar {\n        padding: 0;\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n    }\n\n    .p-datatable-virtualscroller-spacer {\n        display: flex;\n    }\n\n    .p-datatable .p-virtualscroller .p-virtualscroller-loading {\n        transform: none !important;\n        min-height: 0;\n        position: sticky;\n        inset-block-start: 0;\n        inset-inline-start: 0;\n    }\n\n    .p-datatable-paginator-top {\n        border-color: dt('datatable.paginator.top.border.color');\n        border-style: solid;\n        border-width: dt('datatable.paginator.top.border.width');\n    }\n\n    .p-datatable-paginator-bottom {\n        border-color: dt('datatable.paginator.bottom.border.color');\n        border-style: solid;\n        border-width: dt('datatable.paginator.bottom.border.width');\n    }\n\n    .p-datatable-header {\n        background: dt('datatable.header.background');\n        color: dt('datatable.header.color');\n        border-color: dt('datatable.header.border.color');\n        border-style: solid;\n        border-width: dt('datatable.header.border.width');\n        padding: dt('datatable.header.padding');\n    }\n\n    .p-datatable-footer {\n        background: dt('datatable.footer.background');\n        color: dt('datatable.footer.color');\n        border-color: dt('datatable.footer.border.color');\n        border-style: solid;\n        border-width: dt('datatable.footer.border.width');\n        padding: dt('datatable.footer.padding');\n    }\n\n    .p-datatable-header-cell {\n        padding: dt('datatable.header.cell.padding');\n        background: dt('datatable.header.cell.background');\n        border-color: dt('datatable.header.cell.border.color');\n        border-style: solid;\n        border-width: 0 0 1px 0;\n        color: dt('datatable.header.cell.color');\n        font-weight: normal;\n        text-align: start;\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            outline-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n    }\n\n    .p-datatable-column-title {\n        font-weight: dt('datatable.column.title.font.weight');\n    }\n\n    .p-datatable-tbody > tr {\n        outline-color: transparent;\n        background: dt('datatable.row.background');\n        color: dt('datatable.row.color');\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            outline-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n    }\n\n    .p-datatable-tbody > tr > td {\n        text-align: start;\n        border-color: dt('datatable.body.cell.border.color');\n        border-style: solid;\n        border-width: 0 0 1px 0;\n        padding: dt('datatable.body.cell.padding');\n    }\n\n    .p-datatable-hoverable .p-datatable-tbody > tr:not(.p-datatable-row-selected):hover {\n        background: dt('datatable.row.hover.background');\n        color: dt('datatable.row.hover.color');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-row-selected {\n        background: dt('datatable.row.selected.background');\n        color: dt('datatable.row.selected.color');\n    }\n\n    .p-datatable-tbody > tr:has(+ .p-datatable-row-selected) > td {\n        border-block-end-color: dt('datatable.body.cell.selected.border.color');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-row-selected > td {\n        border-block-end-color: dt('datatable.body.cell.selected.border.color');\n    }\n\n    .p-datatable-tbody > tr:focus-visible,\n    .p-datatable-tbody > tr.p-datatable-contextmenu-row-selected {\n        box-shadow: dt('datatable.row.focus.ring.shadow');\n        outline: dt('datatable.row.focus.ring.width') dt('datatable.row.focus.ring.style') dt('datatable.row.focus.ring.color');\n        outline-offset: dt('datatable.row.focus.ring.offset');\n    }\n\n    .p-datatable-tfoot > tr > td {\n        text-align: start;\n        padding: dt('datatable.footer.cell.padding');\n        border-color: dt('datatable.footer.cell.border.color');\n        border-style: solid;\n        border-width: 0 0 1px 0;\n        color: dt('datatable.footer.cell.color');\n        background: dt('datatable.footer.cell.background');\n    }\n\n    .p-datatable-column-footer {\n        font-weight: dt('datatable.column.footer.font.weight');\n    }\n\n    .p-datatable-sortable-column {\n        cursor: pointer;\n        user-select: none;\n        outline-color: transparent;\n    }\n\n    .p-datatable-column-title,\n    .p-datatable-sort-icon,\n    .p-datatable-sort-badge {\n        vertical-align: middle;\n    }\n\n    .p-datatable-sort-icon {\n        color: dt('datatable.sort.icon.color');\n        font-size: dt('datatable.sort.icon.size');\n        width: dt('datatable.sort.icon.size');\n        height: dt('datatable.sort.icon.size');\n        transition: color dt('datatable.transition.duration');\n    }\n\n    .p-datatable-sortable-column:not(.p-datatable-column-sorted):hover {\n        background: dt('datatable.header.cell.hover.background');\n        color: dt('datatable.header.cell.hover.color');\n    }\n\n    .p-datatable-sortable-column:not(.p-datatable-column-sorted):hover .p-datatable-sort-icon {\n        color: dt('datatable.sort.icon.hover.color');\n    }\n\n    .p-datatable-column-sorted {\n        background: dt('datatable.header.cell.selected.background');\n        color: dt('datatable.header.cell.selected.color');\n    }\n\n    .p-datatable-column-sorted .p-datatable-sort-icon {\n        color: dt('datatable.header.cell.selected.color');\n    }\n\n    .p-datatable-sortable-column:focus-visible {\n        box-shadow: dt('datatable.header.cell.focus.ring.shadow');\n        outline: dt('datatable.header.cell.focus.ring.width') dt('datatable.header.cell.focus.ring.style') dt('datatable.header.cell.focus.ring.color');\n        outline-offset: dt('datatable.header.cell.focus.ring.offset');\n    }\n\n    .p-datatable-hoverable .p-datatable-selectable-row {\n        cursor: pointer;\n    }\n\n    .p-datatable-tbody > tr.p-datatable-dragpoint-top > td {\n        box-shadow: inset 0 2px 0 0 dt('datatable.drop.point.color');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-dragpoint-bottom > td {\n        box-shadow: inset 0 -2px 0 0 dt('datatable.drop.point.color');\n    }\n\n    .p-datatable-loading-icon {\n        font-size: dt('datatable.loading.icon.size');\n        width: dt('datatable.loading.icon.size');\n        height: dt('datatable.loading.icon.size');\n    }\n\n    .p-datatable-gridlines .p-datatable-header {\n        border-width: 1px 1px 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-footer {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-paginator-top {\n        border-width: 1px 1px 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-paginator-bottom {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-thead > tr > th {\n        border-width: 1px 0 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-thead > tr > th:last-child {\n        border-width: 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr > td {\n        border-width: 1px 0 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr > td:last-child {\n        border-width: 1px 1px 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr:last-child > td {\n        border-width: 1px 0 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr:last-child > td:last-child {\n        border-width: 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tfoot > tr > td {\n        border-width: 1px 0 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tfoot > tr > td:last-child {\n        border-width: 1px 1px 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines .p-datatable-thead + .p-datatable-tfoot > tr > td {\n        border-width: 0 0 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines .p-datatable-thead + .p-datatable-tfoot > tr > td:last-child {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-thead):has(.p-datatable-tbody) .p-datatable-tbody > tr > td {\n        border-width: 0 0 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-thead):has(.p-datatable-tbody) .p-datatable-tbody > tr > td:last-child {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-tbody):has(.p-datatable-tfoot) .p-datatable-tbody > tr:last-child > td {\n        border-width: 0 0 0 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-tbody):has(.p-datatable-tfoot) .p-datatable-tbody > tr:last-child > td:last-child {\n        border-width: 0 1px 0 1px;\n    }\n\n    .p-datatable.p-datatable-striped .p-datatable-tbody > tr.p-row-odd {\n        background: dt('datatable.row.striped.background');\n    }\n\n    .p-datatable.p-datatable-striped .p-datatable-tbody > tr.p-row-odd.p-datatable-row-selected {\n        background: dt('datatable.row.selected.background');\n        color: dt('datatable.row.selected.color');\n    }\n\n    .p-datatable-striped.p-datatable-hoverable .p-datatable-tbody > tr:not(.p-datatable-row-selected):hover {\n        background: dt('datatable.row.hover.background');\n        color: dt('datatable.row.hover.color');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-header {\n        padding: dt('datatable.header.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-thead > tr > th {\n        padding: dt('datatable.header.cell.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-tbody > tr > td {\n        padding: dt('datatable.body.cell.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-tfoot > tr > td {\n        padding: dt('datatable.footer.cell.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-footer {\n        padding: dt('datatable.footer.sm.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-header {\n        padding: dt('datatable.header.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-thead > tr > th {\n        padding: dt('datatable.header.cell.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-tbody > tr > td {\n        padding: dt('datatable.body.cell.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-tfoot > tr > td {\n        padding: dt('datatable.footer.cell.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-footer {\n        padding: dt('datatable.footer.lg.padding');\n    }\n\n    .p-datatable-row-toggle-button {\n        display: inline-flex;\n        align-items: center;\n        justify-content: center;\n        overflow: hidden;\n        position: relative;\n        width: dt('datatable.row.toggle.button.size');\n        height: dt('datatable.row.toggle.button.size');\n        color: dt('datatable.row.toggle.button.color');\n        border: 0 none;\n        background: transparent;\n        cursor: pointer;\n        border-radius: dt('datatable.row.toggle.button.border.radius');\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            outline-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n        outline-color: transparent;\n        user-select: none;\n    }\n\n    .p-datatable-row-toggle-button:enabled:hover {\n        color: dt('datatable.row.toggle.button.hover.color');\n        background: dt('datatable.row.toggle.button.hover.background');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-row-selected .p-datatable-row-toggle-button:hover {\n        background: dt('datatable.row.toggle.button.selected.hover.background');\n        color: dt('datatable.row.toggle.button.selected.hover.color');\n    }\n\n    .p-datatable-row-toggle-button:focus-visible {\n        box-shadow: dt('datatable.row.toggle.button.focus.ring.shadow');\n        outline: dt('datatable.row.toggle.button.focus.ring.width') dt('datatable.row.toggle.button.focus.ring.style') dt('datatable.row.toggle.button.focus.ring.color');\n        outline-offset: dt('datatable.row.toggle.button.focus.ring.offset');\n    }\n\n    .p-datatable-row-toggle-icon:dir(rtl) {\n        transform: rotate(180deg);\n    }\n";
+var style3 = "\n    .p-datatable {\n        position: relative;\n    }\n\n    .p-datatable-table {\n        border-spacing: 0;\n        border-collapse: separate;\n        width: 100%;\n    }\n\n    .p-datatable-scrollable > .p-datatable-table-container {\n        position: relative;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-thead {\n        inset-block-start: 0;\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-frozen-tbody {\n        position: sticky;\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-tfoot {\n        inset-block-end: 0;\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable .p-datatable-frozen-column {\n        position: sticky;\n        background: dt('datatable.header.cell.background');\n    }\n\n    .p-datatable-scrollable th.p-datatable-frozen-column {\n        z-index: 1;\n    }\n\n    .p-datatable-scrollable > .p-datatable-table-container > .p-datatable-table > .p-datatable-thead,\n    .p-datatable-scrollable > .p-datatable-table-container > .p-virtualscroller > .p-datatable-table > .p-datatable-thead {\n        background: dt('datatable.header.cell.background');\n    }\n\n    .p-datatable-scrollable > .p-datatable-table-container > .p-datatable-table > .p-datatable-tfoot,\n    .p-datatable-scrollable > .p-datatable-table-container > .p-virtualscroller > .p-datatable-table > .p-datatable-tfoot {\n        background: dt('datatable.footer.cell.background');\n    }\n\n    .p-datatable-flex-scrollable {\n        display: flex;\n        flex-direction: column;\n        height: 100%;\n    }\n\n    .p-datatable-flex-scrollable > .p-datatable-table-container {\n        display: flex;\n        flex-direction: column;\n        flex: 1;\n        height: 100%;\n    }\n\n    .p-datatable-scrollable-table > .p-datatable-tbody > .p-datatable-row-group-header {\n        position: sticky;\n        z-index: 1;\n    }\n\n    .p-datatable-resizable-table > .p-datatable-thead > tr > th,\n    .p-datatable-resizable-table > .p-datatable-tfoot > tr > td,\n    .p-datatable-resizable-table > .p-datatable-tbody > tr > td {\n        overflow: hidden;\n        white-space: nowrap;\n    }\n\n    .p-datatable-resizable-table > .p-datatable-thead > tr > th.p-datatable-resizable-column:not(.p-datatable-frozen-column) {\n        background-clip: padding-box;\n        position: relative;\n    }\n\n    .p-datatable-resizable-table-fit > .p-datatable-thead > tr > th.p-datatable-resizable-column:last-child .p-datatable-column-resizer {\n        display: none;\n    }\n\n    .p-datatable-column-resizer {\n        display: block;\n        position: absolute;\n        inset-block-start: 0;\n        inset-inline-end: 0;\n        margin: 0;\n        width: dt('datatable.column.resizer.width');\n        height: 100%;\n        padding: 0;\n        cursor: col-resize;\n        border: 1px solid transparent;\n    }\n\n    .p-datatable-column-header-content {\n        display: flex;\n        align-items: center;\n        gap: dt('datatable.header.cell.gap');\n    }\n\n    .p-datatable-column-resize-indicator {\n        width: dt('datatable.resize.indicator.width');\n        position: absolute;\n        z-index: 10;\n        display: none;\n        background: dt('datatable.resize.indicator.color');\n    }\n\n    .p-datatable-row-reorder-indicator-up,\n    .p-datatable-row-reorder-indicator-down {\n        position: absolute;\n        display: none;\n    }\n\n    .p-datatable-reorderable-column,\n    .p-datatable-reorderable-row-handle {\n        cursor: move;\n    }\n\n    .p-datatable-mask {\n        position: absolute;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        z-index: 2;\n    }\n\n    .p-datatable-inline-filter {\n        display: flex;\n        align-items: center;\n        width: 100%;\n        gap: dt('datatable.filter.inline.gap');\n    }\n\n    .p-datatable-inline-filter .p-datatable-filter-element-container {\n        flex: 1 1 auto;\n        width: 1%;\n    }\n\n    .p-datatable-filter-overlay {\n        background: dt('datatable.filter.overlay.select.background');\n        color: dt('datatable.filter.overlay.select.color');\n        border: 1px solid dt('datatable.filter.overlay.select.border.color');\n        border-radius: dt('datatable.filter.overlay.select.border.radius');\n        box-shadow: dt('datatable.filter.overlay.select.shadow');\n        min-width: 12.5rem;\n    }\n\n    .p-datatable-filter-constraint-list {\n        margin: 0;\n        list-style: none;\n        display: flex;\n        flex-direction: column;\n        padding: dt('datatable.filter.constraint.list.padding');\n        gap: dt('datatable.filter.constraint.list.gap');\n    }\n\n    .p-datatable-filter-constraint {\n        padding: dt('datatable.filter.constraint.padding');\n        color: dt('datatable.filter.constraint.color');\n        border-radius: dt('datatable.filter.constraint.border.radius');\n        cursor: pointer;\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n    }\n\n    .p-datatable-filter-constraint-selected {\n        background: dt('datatable.filter.constraint.selected.background');\n        color: dt('datatable.filter.constraint.selected.color');\n    }\n\n    .p-datatable-filter-constraint:not(.p-datatable-filter-constraint-selected):not(.p-disabled):hover {\n        background: dt('datatable.filter.constraint.focus.background');\n        color: dt('datatable.filter.constraint.focus.color');\n    }\n\n    .p-datatable-filter-constraint:focus-visible {\n        outline: 0 none;\n        background: dt('datatable.filter.constraint.focus.background');\n        color: dt('datatable.filter.constraint.focus.color');\n    }\n\n    .p-datatable-filter-constraint-selected:focus-visible {\n        outline: 0 none;\n        background: dt('datatable.filter.constraint.selected.focus.background');\n        color: dt('datatable.filter.constraint.selected.focus.color');\n    }\n\n    .p-datatable-filter-constraint-separator {\n        border-block-start: 1px solid dt('datatable.filter.constraint.separator.border.color');\n    }\n\n    .p-datatable-popover-filter {\n        display: inline-flex;\n        margin-inline-start: auto;\n    }\n\n    .p-datatable-filter-overlay-popover {\n        background: dt('datatable.filter.overlay.popover.background');\n        color: dt('datatable.filter.overlay.popover.color');\n        border: 1px solid dt('datatable.filter.overlay.popover.border.color');\n        border-radius: dt('datatable.filter.overlay.popover.border.radius');\n        box-shadow: dt('datatable.filter.overlay.popover.shadow');\n        min-width: 12.5rem;\n        padding: dt('datatable.filter.overlay.popover.padding');\n        display: flex;\n        flex-direction: column;\n        gap: dt('datatable.filter.overlay.popover.gap');\n    }\n\n    .p-datatable-filter-operator-dropdown {\n        width: 100%;\n    }\n\n    .p-datatable-filter-rule-list,\n    .p-datatable-filter-rule {\n        display: flex;\n        flex-direction: column;\n        gap: dt('datatable.filter.overlay.popover.gap');\n    }\n\n    .p-datatable-filter-rule {\n        border-block-end: 1px solid dt('datatable.filter.rule.border.color');\n        padding-bottom: dt('datatable.filter.overlay.popover.gap');\n    }\n\n    .p-datatable-filter-rule:last-child {\n        border-block-end: 0 none;\n        padding-bottom: 0;\n    }\n\n    .p-datatable-filter-add-rule-button {\n        width: 100%;\n    }\n\n    .p-datatable-filter-remove-rule-button {\n        width: 100%;\n    }\n\n    .p-datatable-filter-buttonbar {\n        padding: 0;\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n    }\n\n    .p-datatable-virtualscroller-spacer {\n        display: flex;\n    }\n\n    .p-datatable .p-virtualscroller .p-virtualscroller-loading {\n        transform: none !important;\n        min-height: 0;\n        position: sticky;\n        inset-block-start: 0;\n        inset-inline-start: 0;\n    }\n\n    .p-datatable-paginator-top {\n        border-color: dt('datatable.paginator.top.border.color');\n        border-style: solid;\n        border-width: dt('datatable.paginator.top.border.width');\n    }\n\n    .p-datatable-paginator-bottom {\n        border-color: dt('datatable.paginator.bottom.border.color');\n        border-style: solid;\n        border-width: dt('datatable.paginator.bottom.border.width');\n    }\n\n    .p-datatable-header {\n        background: dt('datatable.header.background');\n        color: dt('datatable.header.color');\n        border-color: dt('datatable.header.border.color');\n        border-style: solid;\n        border-width: dt('datatable.header.border.width');\n        padding: dt('datatable.header.padding');\n    }\n\n    .p-datatable-footer {\n        background: dt('datatable.footer.background');\n        color: dt('datatable.footer.color');\n        border-color: dt('datatable.footer.border.color');\n        border-style: solid;\n        border-width: dt('datatable.footer.border.width');\n        padding: dt('datatable.footer.padding');\n    }\n\n    .p-datatable-header-cell {\n        padding: dt('datatable.header.cell.padding');\n        background: dt('datatable.header.cell.background');\n        border-color: dt('datatable.header.cell.border.color');\n        border-style: solid;\n        border-width: 0 0 1px 0;\n        color: dt('datatable.header.cell.color');\n        font-weight: normal;\n        text-align: start;\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            outline-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n    }\n\n    .p-datatable-column-title {\n        font-weight: dt('datatable.column.title.font.weight');\n    }\n\n    .p-datatable-tbody > tr {\n        outline-color: transparent;\n        background: dt('datatable.row.background');\n        color: dt('datatable.row.color');\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            outline-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n    }\n\n    .p-datatable-tbody > tr > td {\n        text-align: start;\n        border-color: dt('datatable.body.cell.border.color');\n        border-style: solid;\n        border-width: 0 0 1px 0;\n        padding: dt('datatable.body.cell.padding');\n    }\n\n    .p-datatable-hoverable .p-datatable-tbody > tr:not(.p-datatable-row-selected):hover {\n        background: dt('datatable.row.hover.background');\n        color: dt('datatable.row.hover.color');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-row-selected {\n        background: dt('datatable.row.selected.background');\n        color: dt('datatable.row.selected.color');\n    }\n\n    .p-datatable-tbody > tr:has(+ .p-datatable-row-selected) > td {\n        border-block-end-color: dt('datatable.body.cell.selected.border.color');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-row-selected > td {\n        border-block-end-color: dt('datatable.body.cell.selected.border.color');\n    }\n\n    .p-datatable-tbody > tr:focus-visible,\n    .p-datatable-tbody > tr.p-datatable-contextmenu-row-selected {\n        box-shadow: dt('datatable.row.focus.ring.shadow');\n        outline: dt('datatable.row.focus.ring.width') dt('datatable.row.focus.ring.style') dt('datatable.row.focus.ring.color');\n        outline-offset: dt('datatable.row.focus.ring.offset');\n    }\n\n    .p-datatable-tfoot > tr > td {\n        text-align: start;\n        padding: dt('datatable.footer.cell.padding');\n        border-color: dt('datatable.footer.cell.border.color');\n        border-style: solid;\n        border-width: 0 0 1px 0;\n        color: dt('datatable.footer.cell.color');\n        background: dt('datatable.footer.cell.background');\n    }\n\n    .p-datatable-column-footer {\n        font-weight: dt('datatable.column.footer.font.weight');\n    }\n\n    .p-datatable-sortable-column {\n        cursor: pointer;\n        user-select: none;\n        outline-color: transparent;\n    }\n\n    .p-datatable-column-title,\n    .p-datatable-sort-icon,\n    .p-datatable-sort-badge {\n        vertical-align: middle;\n    }\n\n    .p-datatable-sort-icon {\n        color: dt('datatable.sort.icon.color');\n        font-size: dt('datatable.sort.icon.size');\n        width: dt('datatable.sort.icon.size');\n        height: dt('datatable.sort.icon.size');\n        transition: color dt('datatable.transition.duration');\n    }\n\n    .p-datatable-sortable-column:not(.p-datatable-column-sorted):hover {\n        background: dt('datatable.header.cell.hover.background');\n        color: dt('datatable.header.cell.hover.color');\n    }\n\n    .p-datatable-sortable-column:not(.p-datatable-column-sorted):hover .p-datatable-sort-icon {\n        color: dt('datatable.sort.icon.hover.color');\n    }\n\n    .p-datatable-column-sorted {\n        background: dt('datatable.header.cell.selected.background');\n        color: dt('datatable.header.cell.selected.color');\n    }\n\n    .p-datatable-column-sorted .p-datatable-sort-icon {\n        color: dt('datatable.header.cell.selected.color');\n    }\n\n    .p-datatable-sortable-column:focus-visible {\n        box-shadow: dt('datatable.header.cell.focus.ring.shadow');\n        outline: dt('datatable.header.cell.focus.ring.width') dt('datatable.header.cell.focus.ring.style') dt('datatable.header.cell.focus.ring.color');\n        outline-offset: dt('datatable.header.cell.focus.ring.offset');\n    }\n\n    .p-datatable-hoverable .p-datatable-selectable-row {\n        cursor: pointer;\n    }\n\n    .p-datatable-tbody > tr.p-datatable-dragpoint-top > td {\n        box-shadow: inset 0 2px 0 0 dt('datatable.drop.point.color');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-dragpoint-bottom > td {\n        box-shadow: inset 0 -2px 0 0 dt('datatable.drop.point.color');\n    }\n\n    .p-datatable-loading-icon {\n        font-size: dt('datatable.loading.icon.size');\n        width: dt('datatable.loading.icon.size');\n        height: dt('datatable.loading.icon.size');\n    }\n\n    .p-datatable-gridlines .p-datatable-header {\n        border-width: 1px 1px 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-footer {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-paginator-top {\n        border-width: 1px 1px 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-paginator-bottom {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-thead > tr > th {\n        border-width: 1px 0 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-thead > tr > th:last-child {\n        border-width: 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr > td {\n        border-width: 1px 0 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr > td:last-child {\n        border-width: 1px 1px 0 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr:last-child > td {\n        border-width: 1px 0 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tbody > tr:last-child > td:last-child {\n        border-width: 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tfoot > tr > td {\n        border-width: 1px 0 1px 1px;\n    }\n\n    .p-datatable-gridlines .p-datatable-tfoot > tr > td:last-child {\n        border-width: 1px 1px 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines .p-datatable-thead + .p-datatable-tfoot > tr > td {\n        border-width: 0 0 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines .p-datatable-thead + .p-datatable-tfoot > tr > td:last-child {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-thead):has(.p-datatable-tbody) .p-datatable-tbody > tr > td {\n        border-width: 0 0 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-thead):has(.p-datatable-tbody) .p-datatable-tbody > tr > td:last-child {\n        border-width: 0 1px 1px 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-tbody):has(.p-datatable-tfoot) .p-datatable-tbody > tr:last-child > td {\n        border-width: 0 0 0 1px;\n    }\n\n    .p-datatable.p-datatable-gridlines:has(.p-datatable-tbody):has(.p-datatable-tfoot) .p-datatable-tbody > tr:last-child > td:last-child {\n        border-width: 0 1px 0 1px;\n    }\n\n    .p-datatable.p-datatable-striped .p-datatable-tbody > tr.p-row-odd {\n        background: dt('datatable.row.striped.background');\n    }\n\n    .p-datatable.p-datatable-striped .p-datatable-tbody > tr.p-row-odd.p-datatable-row-selected {\n        background: dt('datatable.row.selected.background');\n        color: dt('datatable.row.selected.color');\n    }\n\n    .p-datatable-striped.p-datatable-hoverable .p-datatable-tbody > tr:not(.p-datatable-row-selected):hover {\n        background: dt('datatable.row.hover.background');\n        color: dt('datatable.row.hover.color');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-header {\n        padding: dt('datatable.header.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-thead > tr > th {\n        padding: dt('datatable.header.cell.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-tbody > tr > td {\n        padding: dt('datatable.body.cell.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-tfoot > tr > td {\n        padding: dt('datatable.footer.cell.sm.padding');\n    }\n\n    .p-datatable.p-datatable-sm .p-datatable-footer {\n        padding: dt('datatable.footer.sm.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-header {\n        padding: dt('datatable.header.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-thead > tr > th {\n        padding: dt('datatable.header.cell.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-tbody > tr > td {\n        padding: dt('datatable.body.cell.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-tfoot > tr > td {\n        padding: dt('datatable.footer.cell.lg.padding');\n    }\n\n    .p-datatable.p-datatable-lg .p-datatable-footer {\n        padding: dt('datatable.footer.lg.padding');\n    }\n\n    .p-datatable-row-toggle-button {\n        display: inline-flex;\n        align-items: center;\n        justify-content: center;\n        overflow: hidden;\n        position: relative;\n        width: dt('datatable.row.toggle.button.size');\n        height: dt('datatable.row.toggle.button.size');\n        color: dt('datatable.row.toggle.button.color');\n        border: 0 none;\n        background: transparent;\n        cursor: pointer;\n        border-radius: dt('datatable.row.toggle.button.border.radius');\n        transition:\n            background dt('datatable.transition.duration'),\n            color dt('datatable.transition.duration'),\n            border-color dt('datatable.transition.duration'),\n            outline-color dt('datatable.transition.duration'),\n            box-shadow dt('datatable.transition.duration');\n        outline-color: transparent;\n        user-select: none;\n    }\n\n    .p-datatable-row-toggle-button:enabled:hover {\n        color: dt('datatable.row.toggle.button.hover.color');\n        background: dt('datatable.row.toggle.button.hover.background');\n    }\n\n    .p-datatable-tbody > tr.p-datatable-row-selected .p-datatable-row-toggle-button:hover {\n        background: dt('datatable.row.toggle.button.selected.hover.background');\n        color: dt('datatable.row.toggle.button.selected.hover.color');\n    }\n\n    .p-datatable-row-toggle-button:focus-visible {\n        box-shadow: dt('datatable.row.toggle.button.focus.ring.shadow');\n        outline: dt('datatable.row.toggle.button.focus.ring.width') dt('datatable.row.toggle.button.focus.ring.style') dt('datatable.row.toggle.button.focus.ring.color');\n        outline-offset: dt('datatable.row.toggle.button.focus.ring.offset');\n    }\n\n    .p-datatable-row-toggle-icon:dir(rtl) {\n        transform: rotate(180deg);\n    }\n";
 
 // node_modules/primeng/fesm2022/primeng-table.mjs
-var _c02 = ["header"];
-var _c1 = ["headergrouped"];
-var _c2 = ["body"];
-var _c3 = ["loadingbody"];
-var _c4 = ["caption"];
-var _c5 = ["footer"];
-var _c6 = ["footergrouped"];
+var _c03 = ["header"];
+var _c12 = ["headergrouped"];
+var _c22 = ["body"];
+var _c32 = ["loadingbody"];
+var _c42 = ["caption"];
+var _c52 = ["footer"];
+var _c62 = ["footergrouped"];
 var _c7 = ["summary"];
 var _c8 = ["colgroup"];
 var _c9 = ["expandedrow"];
 var _c10 = ["groupheader"];
 var _c11 = ["groupfooter"];
-var _c12 = ["frozenexpandedrow"];
+var _c122 = ["frozenexpandedrow"];
 var _c13 = ["frozenheader"];
 var _c14 = ["frozenbody"];
 var _c15 = ["frozenfooter"];
@@ -276,7 +1534,7 @@ var _c18 = ["paginatorleft"];
 var _c19 = ["paginatorright"];
 var _c20 = ["paginatordropdownitem"];
 var _c21 = ["loadingicon"];
-var _c22 = ["reorderindicatorupicon"];
+var _c222 = ["reorderindicatorupicon"];
 var _c23 = ["reorderindicatordownicon"];
 var _c24 = ["sorticon"];
 var _c25 = ["checkboxicon"];
@@ -286,7 +1544,7 @@ var _c28 = ["paginatorfirstpagelinkicon"];
 var _c29 = ["paginatorlastpagelinkicon"];
 var _c30 = ["paginatorpreviouspagelinkicon"];
 var _c31 = ["paginatornextpagelinkicon"];
-var _c32 = ["resizeHelper"];
+var _c322 = ["resizeHelper"];
 var _c33 = ["reorderIndicatorUp"];
 var _c34 = ["reorderIndicatorDown"];
 var _c35 = ["wrapper"];
@@ -301,7 +1559,7 @@ var _c41 = (a0, a1) => ({
   $implicit: a0,
   options: a1
 });
-var _c42 = (a0) => ({
+var _c422 = (a0) => ({
   columns: a0
 });
 var _c43 = (a0) => ({
@@ -566,7 +1824,7 @@ function Table_ng_container_6_Template(rf, ctx) {
     const ctx_r0 = ɵɵnextContext();
     const buildInTable_r6 = ɵɵreference(8);
     ɵɵadvance();
-    ɵɵproperty("ngTemplateOutlet", buildInTable_r6)("ngTemplateOutletContext", ɵɵpureFunction2(4, _c41, ctx_r0.processedData, ɵɵpureFunction1(2, _c42, ctx_r0.columns)));
+    ɵɵproperty("ngTemplateOutlet", buildInTable_r6)("ngTemplateOutletContext", ɵɵpureFunction2(4, _c41, ctx_r0.processedData, ɵɵpureFunction1(2, _c422, ctx_r0.columns)));
   }
 }
 function Table_ng_template_7_ng_container_2_Template(rf, ctx) {
@@ -1314,7 +2572,7 @@ function CellEditor_ng_container_1_Template(rf, ctx) {
     ɵɵproperty("ngTemplateOutlet", ctx_r0.outputTemplate || ctx_r0._outputTemplate);
   }
 }
-var _c52 = ["rb"];
+var _c522 = ["rb"];
 function TableCheckbox_Conditional_1_ng_template_0_0_ng_template_0_Template(rf, ctx) {
 }
 function TableCheckbox_Conditional_1_ng_template_0_0_Template(rf, ctx) {
@@ -1895,7 +3153,7 @@ function ColumnFilterFormElement_ng_template_1_Template(rf, ctx) {
 var theme = (
   /*css*/
   `
-    ${style2}
+    ${style3}
 
     /* For PrimeNG */
     .p-datatable-scrollable-table > .p-datatable-thead {
@@ -2024,7 +3282,7 @@ var theme = (
     }
 `
 );
-var classes = {
+var classes2 = {
   root: ({
     instance
   }) => ["p-datatable p-component", {
@@ -2156,7 +3414,7 @@ var inlineStyles = {
 var TableStyle = class _TableStyle extends BaseStyle {
   name = "datatable";
   theme = theme;
-  classes = classes;
+  classes = classes2;
   inlineStyles = inlineStyles;
   static ɵfac = /* @__PURE__ */ (() => {
     let ɵTableStyle_BaseFactory;
@@ -4343,12 +5601,12 @@ var Table = class _Table extends BaseComponent {
     let innerHTML = "";
     width.forEach((width2, index) => {
       let colWidth = index === colIndex ? newColumnWidth : nextColumnWidth && index === colIndex + 1 ? nextColumnWidth : width2;
-      let style3 = `width: ${colWidth}px !important; max-width: ${colWidth}px !important;`;
+      let style4 = `width: ${colWidth}px !important; max-width: ${colWidth}px !important;`;
       innerHTML += `
                 #${this.id}-table > .p-datatable-thead > tr > th:nth-child(${index + 1}),
                 #${this.id}-table > .p-datatable-tbody > tr > td:nth-child(${index + 1}),
                 #${this.id}-table > .p-datatable-tfoot > tr > td:nth-child(${index + 1}) {
-                    ${style3}
+                    ${style4}
                 }
             `;
     });
@@ -4544,12 +5802,12 @@ var Table = class _Table extends BaseComponent {
         this.createStyleElement();
         let innerHTML = "";
         widths.forEach((width, index) => {
-          let style3 = `width: ${width}px !important; max-width: ${width}px !important`;
+          let style4 = `width: ${width}px !important; max-width: ${width}px !important`;
           innerHTML += `
                         #${this.id}-table > .p-datatable-thead > tr > th:nth-child(${index + 1}),
                         #${this.id}-table > .p-datatable-tbody > tr > td:nth-child(${index + 1}),
                         #${this.id}-table > .p-datatable-tfoot > tr > td:nth-child(${index + 1}) {
-                            ${style3}
+                            ${style4}
                         }
                     `;
         });
@@ -4678,19 +5936,19 @@ var Table = class _Table extends BaseComponent {
     selectors: [["p-table"]],
     contentQueries: function Table_ContentQueries(rf, ctx, dirIndex) {
       if (rf & 1) {
-        ɵɵcontentQuery(dirIndex, _c02, 4);
-        ɵɵcontentQuery(dirIndex, _c1, 4);
-        ɵɵcontentQuery(dirIndex, _c2, 4);
-        ɵɵcontentQuery(dirIndex, _c3, 4);
-        ɵɵcontentQuery(dirIndex, _c4, 4);
-        ɵɵcontentQuery(dirIndex, _c5, 4);
-        ɵɵcontentQuery(dirIndex, _c6, 4);
+        ɵɵcontentQuery(dirIndex, _c03, 4);
+        ɵɵcontentQuery(dirIndex, _c12, 4);
+        ɵɵcontentQuery(dirIndex, _c22, 4);
+        ɵɵcontentQuery(dirIndex, _c32, 4);
+        ɵɵcontentQuery(dirIndex, _c42, 4);
+        ɵɵcontentQuery(dirIndex, _c52, 4);
+        ɵɵcontentQuery(dirIndex, _c62, 4);
         ɵɵcontentQuery(dirIndex, _c7, 4);
         ɵɵcontentQuery(dirIndex, _c8, 4);
         ɵɵcontentQuery(dirIndex, _c9, 4);
         ɵɵcontentQuery(dirIndex, _c10, 4);
         ɵɵcontentQuery(dirIndex, _c11, 4);
-        ɵɵcontentQuery(dirIndex, _c12, 4);
+        ɵɵcontentQuery(dirIndex, _c122, 4);
         ɵɵcontentQuery(dirIndex, _c13, 4);
         ɵɵcontentQuery(dirIndex, _c14, 4);
         ɵɵcontentQuery(dirIndex, _c15, 4);
@@ -4700,7 +5958,7 @@ var Table = class _Table extends BaseComponent {
         ɵɵcontentQuery(dirIndex, _c19, 4);
         ɵɵcontentQuery(dirIndex, _c20, 4);
         ɵɵcontentQuery(dirIndex, _c21, 4);
-        ɵɵcontentQuery(dirIndex, _c22, 4);
+        ɵɵcontentQuery(dirIndex, _c222, 4);
         ɵɵcontentQuery(dirIndex, _c23, 4);
         ɵɵcontentQuery(dirIndex, _c24, 4);
         ɵɵcontentQuery(dirIndex, _c25, 4);
@@ -4751,7 +6009,7 @@ var Table = class _Table extends BaseComponent {
     },
     viewQuery: function Table_Query(rf, ctx) {
       if (rf & 1) {
-        ɵɵviewQuery(_c32, 5);
+        ɵɵviewQuery(_c322, 5);
         ɵɵviewQuery(_c33, 5);
         ɵɵviewQuery(_c34, 5);
         ɵɵviewQuery(_c35, 5);
@@ -8141,7 +9399,7 @@ var TableRadioButton = class _TableRadioButton {
     selectors: [["p-tableRadioButton"]],
     viewQuery: function TableRadioButton_Query(rf, ctx) {
       if (rf & 1) {
-        ɵɵviewQuery(_c52, 5);
+        ɵɵviewQuery(_c522, 5);
       }
       if (rf & 2) {
         let _t;
@@ -9336,9 +10594,9 @@ var ColumnFilter = class _ColumnFilter extends BaseComponent {
     selectors: [["p-columnFilter"], ["p-column-filter"], ["p-columnfilter"]],
     contentQueries: function ColumnFilter_ContentQueries(rf, ctx, dirIndex) {
       if (rf & 1) {
-        ɵɵcontentQuery(dirIndex, _c02, 4);
+        ɵɵcontentQuery(dirIndex, _c03, 4);
         ɵɵcontentQuery(dirIndex, _c53, 4);
-        ɵɵcontentQuery(dirIndex, _c5, 4);
+        ɵɵcontentQuery(dirIndex, _c52, 4);
         ɵɵcontentQuery(dirIndex, _c54, 4);
         ɵɵcontentQuery(dirIndex, _c55, 4);
         ɵɵcontentQuery(dirIndex, _c56, 4);
