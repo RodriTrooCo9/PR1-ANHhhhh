@@ -15,22 +15,23 @@ export const roleGuard: CanActivateFn = (route, state) => {
   }
 
   // Corregido: Accede a la propiedad "userRole" del servicio
-  const userRole = authService.userRole;
+  // Suscríbete al Observable para obtener el valor actual del rol
+  let hasAccess = false;
+  authService.userRole$.subscribe(userRole => {
+    if (!userRole) {
+      authService.logout();
+      router.navigate(['/login']);
+      hasAccess = false;
+      return;
+    }
 
-  if (!userRole) {
-    // No hay rol para el usuario (no autenticado o token inválido)
-    authService.logout(); // Opcional: limpiar token
-    router.navigate(['/login']);
-    return false;
-  }
-
-  // Verifica si el rol del usuario está incluido en los roles requeridos
-  if (requiredRoles.includes(userRole)) {
-    return true; // El usuario tiene el rol requerido, permite el acceso
-  } else {
-    // El usuario no tiene el rol, redirige a una página de acceso denegado
-    console.warn(`Acceso denegado: El usuario con rol "${userRole}" intentó acceder a una ruta que requiere roles: ${requiredRoles.join(', ')}`);
-    router.navigate(['/accessdenied']); 
-    return false;
-  }
+    if (requiredRoles.includes(userRole)) {
+      hasAccess = true;
+    } else {
+      console.warn(`Acceso denegado: El usuario con rol "${userRole}" intentó acceder a una ruta que requiere roles: ${requiredRoles.join(', ')}`);
+      router.navigate(['/accessdenied']);
+      hasAccess = false;
+    }
+  });
+  return hasAccess;
 };

@@ -1,17 +1,19 @@
-// src/app/guards/legal.guard.ts
-
-import { inject } from '@angular/core';
-import { CanActivateFn, Router } from '@angular/router';
+import { Injectable } from '@angular/core';
+import { CanActivate, ActivatedRouteSnapshot, Router } from '@angular/router';
 import { AuthService } from '../services/auth.service';
 
-export const legalGuard: CanActivateFn = (route, state) => {
-  const authService = inject(AuthService);
-  const router = inject(Router);
-  
-  if (authService.userRole === 'Legal' || authService.userRole === 'Desarrollador') {
-    return true;
-  } else {
-    router.navigate(['/auth/access-denied']);
-    return false;
+@Injectable({ providedIn: 'root' })
+export class LegalGuard implements CanActivate {
+  constructor(private authService: AuthService, private router: Router) { }
+
+  canActivate(route: ActivatedRouteSnapshot): boolean {
+    const userRole = this.authService.getCurrentUserRole();
+
+    if (userRole === 'Legal' || userRole === 'Desarrollador') {
+      return true;
+    } else {
+      this.router.navigate(['/acceso-denegado']);
+      return false;
+    }
   }
-};
+}

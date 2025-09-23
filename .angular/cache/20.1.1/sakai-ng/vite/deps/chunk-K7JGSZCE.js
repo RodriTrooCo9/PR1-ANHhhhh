@@ -1,13 +1,13 @@
 import {
+  withHttpTransferCache
+} from "./chunk-7NTGYJND.js";
+import {
   DomRendererFactory2,
   EVENT_MANAGER_PLUGINS,
   EventManager,
   EventManagerPlugin,
   SharedStylesHost
 } from "./chunk-DSNLF2ZU.js";
-import {
-  withHttpTransferCache
-} from "./chunk-7NTGYJND.js";
 import {
   CommonModule,
   DomAdapter,
@@ -1298,4 +1298,4 @@ export {
    * License: MIT
    *)
 */
-//# sourceMappingURL=chunk-AIG5IYF7.js.map
+//# sourceMappingURL=chunk-K7JGSZCE.js.map

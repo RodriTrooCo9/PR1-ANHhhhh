@@ -27,8 +27,8 @@ import { AreaTecnica } from './area-tecnica/area-tecnica';
 import { Routes } from '@angular/router';
 
 import { authGuard } from '../../guards/auth.guard'; 
-import { legalGuard } from '../../guards/legal.guard'; 
-import { tecnicoGuard } from '../../guards/tecnico.guard'; 
+import { LegalGuard} from '../../guards/legal.guard'; 
+import { TecnicoGuard } from '../../guards/tecnico.guard'; 
 import { unsavedChangesGuard } from '@/guards/unsaved-changes-guard';
 
 
@@ -42,44 +42,44 @@ export default [
         path:'bajaempresa',
         data: {Breadcrumb: 'Baja Empresa'}, 
         component:BajaEmpresa,
-        canActivate: [legalGuard, tecnicoGuard] 
+        canActivate: [LegalGuard, TecnicoGuard] 
     },
     {
         path:'bajapersonal', 
         data: {Breadcrumb: 'Baja Personal'}, 
         component: BajaPersonal,
-        canActivate: [legalGuard, tecnicoGuard]
+        canActivate: [LegalGuard, TecnicoGuard]
 
     },
      {
         path:'listaempresa',
         data: {Breadcrumb: 'Lista Empresa'},
         component: ListaEmpresas,
-        canActivate: [legalGuard, tecnicoGuard] // Requiere ambos roles
+        canActivate: [LegalGuard, TecnicoGuard] // Requiere ambos roles
     },
     {
         path:'revision-formulario',
         data: { breadcrumb: 'Revision Formulario' },
         component: RevisiónFormulario,
-        canActivate: [tecnicoGuard] // Requiere solo el rol Técnico
+        canActivate: [TecnicoGuard] // Requiere solo el rol Técnico
     }, 
     {
         path:'forms-pendientes',
         data: { breadcrumb: 'Forms Pendientes' },
         component: FormsPendientes,
-        canActivate: [legalGuard, tecnicoGuard] // Requiere ambos roles
+        canActivate: [LegalGuard, TecnicoGuard] // Requiere ambos roles
     },
     {
         path: 'area-legal',
         data: {Breadcrumb: 'Area Legal'},
         component: AreaLegal,
-        canActivate: [legalGuard] // Requiere solo el rol Legal
+        canActivate: [LegalGuard] // Requiere solo el rol Legal
     },
     {
         path: 'area-tecnica',
         data: {Breadcrumb: 'Area Tecnica'},
         component: AreaTecnica,
-        canActivate: [tecnicoGuard] // Requiere solo el rol Técnico
+        canActivate: [TecnicoGuard] // Requiere solo el rol Técnico
     },
     {
         path:'formempresa', 
@@ -93,9 +93,6 @@ export default [
         component: FormsTrabajador,
         canActivate: [unsavedChangesGuard]
     },
-
-  //  {path:'renovacionempresa', data: {Breadcrumb: 'Renovacion Empresa'}, component: RenovacionEmpresa},
-  // {path:'renovaciontrabajador', data: {Breadcrumb: 'Renovacion Trabajador'}, component: RenovacionTrabajador},
     {path:'observaciones', data: {Breadcrumb: 'Observaciones'}, component: Observaciones},
     {path:'generador-pdf', data: {Breadcrumb: 'GeneradorPDF'}, component: GeneradorPDF},
 
@@ -106,13 +103,19 @@ export default [
         * rutas de los componentes de la pestanña de instaladoras 
      */
     { path: 'personal', data: { breadcrumb: 'Personal' }, component: Personal },
-    { path: 'curriculumEmpresa', data: { breadcrumb: 'Curriculum' }, component: CurriculumEmpresa },
+    { 
+        path: 'curriculumEmpresa', 
+        data: { breadcrumb: 'Curriculum' },
+        component: CurriculumEmpresa,
+        canActivate: [authGuard] 
+    },
+
     { path: 'solicitud', data: { breadcrumb: 'Solicitud' }, component: Solicitud },
     /*
     paginas rutas de menu y de notfound  
      */
     { path: 'menu', data: { breadcrumb: 'Menu' }, component: Menu }, // no comentar o quitar esta linea, es importante para redireccionar a la pagina de notfound
-    { path: '**', redirectTo: '/notfound' } // no comentar o quitar esta linea, es importante para redireccionar a la pagina de notfound
-
+    { path: '**', redirectTo: '/notfound' }, // no comentar o quitar esta linea, es importante para redireccionar a la pagina de notfound
+    { path: '', redirectTo: 'auth/login', pathMatch: 'full' } 
 
 ] as Routes;

@@ -15,11 +15,10 @@ import { InputGroupAddonModule } from 'primeng/inputgroupaddon';
 import { SelectModule } from 'primeng/select';
 import { DatePickerModule } from 'primeng/datepicker'; 
 import { PerfilService } from '../../../services/perfil.service';
-import { Usuario } from '../../../models/perfil-usuario.model';
-
-
+import { Persona } from '../../../models/persona.model';
 import { MessageService } from 'primeng/api';
 import { LugaresService, LugarEmision } from '../../../services/lugares.service';
+import { HttpClient, HttpErrorResponse } from '@angular/common/http';
 
 @Component({
   selector: 'app-formulario-empleado',
@@ -61,7 +60,8 @@ export class FormsTrabajador implements OnInit {
   constructor(
     private messageService: MessageService,
     private perfilService: PerfilService,
-    private lugaresService: LugaresService
+    private lugaresService: LugaresService,
+    private http: HttpClient
   ) { }
 
   ngOnInit(): void {
@@ -78,35 +78,37 @@ export class FormsTrabajador implements OnInit {
         this.messageService.add({ severity: 'error', summary: 'Error', detail: 'No se pudieron cargar los lugares de emisión.' });
       }
     )
-     
-    
   }
-
   enviarFormulario() {
-    this.messageService.add({ severity: 'success', summary: 'Éxito', detail: 'Formulario enviado.' });
-    console.log('Formulario enviado:', this.trabajador);
 
-    const nuevoUsuario: Usuario = {
-      // Usar un ID temporal, en un caso real vendría de la base de datos
-      id: '1', 
-      nombre: this.trabajador.nombresApellidos.split(' ')[0],
-      apellido: this.trabajador.nombresApellidos.split(' ').slice(1).join(' '),
-      email: '', 
-      telefono: this.trabajador.numeroCelular,
-      fechaNacimiento: this.trabajador.fechaNacimiento,
-      direccion: this.trabajador.direccionDomicilio,
-      rol: 'Empleado',  
-      bio: '', 
-      habilidades: [],
-      edad: 0, 
-      ingresos: 0,  
-      profesion: '',  
-      avatarUrl: '' 
-    };
+   const personaData: Persona = {
+    nombre: this.trabajador.nombre,
+    primer_apellido: this.trabajador.primer_apellido,
+    segundo_apellido: this.trabajador.segundo_apellido || '', // Usar un valor por defecto si es opcional
+    fecha_nacimiento: this.trabajador.fechaNacimiento ? new Date(this.trabajador.fechaNacimiento).toISOString().split('T')[0] : '',
+    numero_identificacion: this.trabajador.ciNumero,
+    complemento: this.trabajador.ciLugarEmision?.code || '',
+    genero: '1',
+    direccion: this.trabajador.direccionDomicilio,
+    telefono: this.trabajador.numeroCelular,
+    correo: this.trabajador.correo
+  };
 
+    const apiUrl = '/api/Persona';
 
-
+    this.http.post(apiUrl, personaData).subscribe({
+      next: (response) => {
+        console.log('Respuesta del servidor:', response);
+        this.messageService.add({ severity: 'success', summary: 'Éxito', detail: 'Datos de la persona enviados correctamente.' });
+      },
+      error: (err: HttpErrorResponse) => {
+        console.error('Error al enviar los datos:', err);
+        this.messageService.add({ severity: 'error', summary: 'Error', detail: 'Hubo un problema al enviar el formulario. ' + err.statusText });
+      }
+    });
   }
+
+
    agregarExperiencia() {
     if (this.experiencias.length < 5) {
       this.experiencias.push({ empresa: '', cargo: '', fechaInicio: null, fechaFin: null });

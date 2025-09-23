@@ -4,7 +4,6 @@ import { provideAnimationsAsync } from '@angular/platform-browser/animations/asy
 import { provideRouter, withEnabledBlockingInitialNavigation, withInMemoryScrolling } from '@angular/router';
 import Aura from '@primeuix/themes/aura';
 import { providePrimeNG } from 'primeng/config';
-
 import { appRoutes } from './app.routes';
 import { AuthInterceptor } from './app/interceptors/auth.interceptor'; 
 
@@ -12,15 +11,15 @@ export const appConfig: ApplicationConfig = {
     providers: [
 
         provideZoneChangeDetection({ eventCoalescing: true }),
-        provideRouter(appRoutes, withInMemoryScrolling({ anchorScrolling: 'enabled', scrollPositionRestoration: 'enabled' }), withEnabledBlockingInitialNavigation()),
+        provideRouter(appRoutes, withInMemoryScrolling({ anchorScrolling: 'enabled', scrollPositionRestoration: 'enabled' }), 
+        withEnabledBlockingInitialNavigation()),
         provideHttpClient(
             withFetch(),
             withInterceptorsFromDi(),
-           
-                       withInterceptors([AuthInterceptor])
+            withInterceptors([AuthInterceptor])
         ),
 
-        provideAnimationsAsync(),
+        provideAnimationsAsync(),   
         providePrimeNG({ theme: { preset: Aura, options: { darkModeSelector: '.app-dark' } } })
         
     ]

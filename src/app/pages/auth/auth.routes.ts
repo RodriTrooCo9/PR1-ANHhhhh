@@ -5,9 +5,8 @@ import { Login } from './login/login';   // Aquí está tu componente de Login
 import { Error } from './error/error';   // Asegúrate de que estas rutas de componentes sean correctas
 
 export default [
+    { path: 'login', component: Login },
     { path: 'access', component: Access },
     { path: 'error', component: Error },
-    // Si tu componente de Login ya está en app.routes.ts, puedes quitarlo de aquí
-    // O si quieres que /auth/login sea también una opción:
-    { path: 'login', component: Login }
+  
 ] as Routes;

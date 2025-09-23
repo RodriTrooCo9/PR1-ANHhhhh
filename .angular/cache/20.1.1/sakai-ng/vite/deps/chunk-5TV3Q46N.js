@@ -304,15 +304,11 @@ var zindexutils = ZIndexUtils();
 var transformToBoolean = (value) => {
   return !!value;
 };
-var transformToNumber = (value) => {
-  return typeof value === "string" ? parseFloat(value) : value;
-};
 
 export {
   ObjectUtils,
   UniqueComponentId,
   zindexutils,
-  transformToBoolean,
-  transformToNumber
+  transformToBoolean
 };
-//# sourceMappingURL=chunk-LAEM3SZL.js.map
+//# sourceMappingURL=chunk-5TV3Q46N.js.map

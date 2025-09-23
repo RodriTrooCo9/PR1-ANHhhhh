@@ -1,11 +1,16 @@
-export interface LoginRequest {
+// src/app/models/auth.model.ts
+
+/**
+ * Interfaz para las credenciales de inicio de sesión.
+ */
+export interface LoginCredentials {
   login: string;
   clave: string;
 }
 
+/**
+ * Interfaz para la respuesta de la API de inicio de sesión.
+ */
 export interface LoginResponse {
-  // Define las propiedades de la respuesta del servidor aquí.
-  // Por ejemplo, un token de autenticación, datos de usuario, etc.
   token: string;
-  usuarioId: number;
 }

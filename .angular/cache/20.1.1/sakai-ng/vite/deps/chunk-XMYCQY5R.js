@@ -8,13 +8,13 @@ import {
   BaseStyle
 } from "./chunk-X23Z3ZPX.js";
 import {
-  PrimeTemplate,
-  SharedModule
-} from "./chunk-NIHKOJT4.js";
-import {
   NG_VALUE_ACCESSOR,
   NgControl
 } from "./chunk-ZMGJ2TH5.js";
+import {
+  PrimeTemplate,
+  SharedModule
+} from "./chunk-NIHKOJT4.js";
 import {
   B,
   k
@@ -692,4 +692,4 @@ export {
   Checkbox,
   CheckboxModule
 };
-//# sourceMappingURL=chunk-NC5ZUA34.js.map
+//# sourceMappingURL=chunk-XMYCQY5R.js.map

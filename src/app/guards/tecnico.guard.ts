@@ -1,18 +1,19 @@
-// src/app/guards/tecnico.guard.ts
-
-import { inject } from '@angular/core';
-import { CanActivateFn, Router } from '@angular/router';
+import { Injectable } from '@angular/core';
+import { CanActivate, ActivatedRouteSnapshot, Router } from '@angular/router';
 import { AuthService } from '../services/auth.service';
 
-export const tecnicoGuard: CanActivateFn = (route, state) => {
-  const authService = inject(AuthService);
-  const router = inject(Router);
+@Injectable({ providedIn: 'root' })
+export class TecnicoGuard implements CanActivate {
+  constructor(private authService: AuthService, private router: Router) { }
 
-  // Accede a la nueva propiedad que devuelve el valor actual
-  if (authService.userRole === 'Tecnico' || authService.userRole === 'Desarrollador') {
-    return true;
-  } else {
-    router.navigate(['/auth/access-denied']);
-    return false;
+  canActivate(route: ActivatedRouteSnapshot): boolean {
+    const userRole = this.authService.getCurrentUserRole();
+
+    if (userRole === 'Tecnico' || userRole === 'Desarrollador') {
+      return true;
+    } else {
+      this.router.navigate(['/acceso-denegado']);
+      return false;
+    }
   }
-};
+}

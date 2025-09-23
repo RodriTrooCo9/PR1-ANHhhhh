@@ -1,14 +1,68 @@
-<div class="curriculum-container">
-  <h2>Datos de la Empresa</h2>
-  
-  <div *ngIf="empresaData">
-    <p><strong>Nombre de la Empresa:</strong> {{ empresaData.nombre }}</p>
-    <p><strong>NIT:</strong> {{ empresaData.nit }}</p>
-    <p><strong>Dirección:</strong> {{ empresaData.direccion }}</p>
-    <p><strong>Teléfono:</strong> {{ empresaData.telefono }}</p>
+<div class="card">
+  <div class="text-center">
+    <h2 class="text-2xl font-bold">Curriculum Empresa</h2>
+    <p>Detalles completos de la empresa</p>
+  </div>
+
+  <div *ngIf="isLoading" class="text-center mt-8">
+    <p>Cargando datos...</p>
     </div>
-  
-  <div *ngIf="!empresaData">
-    <p>No se encontraron datos de la empresa.</p>
+
+  <div *ngIf="!isLoading && error" class="text-center mt-8 text-red-500">
+    <p>No se pudo cargar la información de la empresa. Intente nuevamente más tarde.</p>
+  </div>
+
+  <div *ngIf="entidadData" class="p-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div class="info-item">
+        <label class="font-bold">Tipo:</label>
+        <span>{{ entidadData.tipo }}</span>
+      </div>
+      <div class="info-item">
+        <label class="font-bold">Sociedad:</label>
+        <span>{{ entidadData.sociedad }}</span>
+      </div>
+
+      <div class="info-item">
+        <label class="font-bold">Área:</label>
+        <span>{{ entidadData.area }}</span>
+      </div>
+      <div class="info-item">
+        <label class="font-bold">Localidad:</label>
+        <span>{{ entidadData.localidad }}</span>
+      </div>
+
+      <div class="info-item">
+        <label class="font-bold">Municipio:</label>
+        <span>{{ entidadData.municipio }}</span>
+      </div>
+      <div class="info-item">
+        <label class="font-bold">Provincia:</label>
+        <span>{{ entidadData.provincia }}</span>
+      </div>
+
+      <div class="info-item">
+        <label class="font-bold">Departamento:</label>
+        <span>{{ entidadData.departamento }}</span>
+      </div>
+      <div class="info-item">
+        <label class="font-bold">Denominación:</label>
+        <span>{{ entidadData.denominacion }}</span>
+      </div>
+
+      <div class="info-item">
+        <label class="font-bold">Sigla:</label>
+        <span>{{ entidadData.sigla }}</span>
+      </div>
+      <div class="info-item">
+        <label class="font-bold">Estado de Operación:</label>
+        <span>{{ entidadData.estado_operacion }}</span>
+      </div>
+
+      <div class="info-item col-span-1 md:col-span-2">
+        <label class="font-bold">Empadronado:</label>
+        <span>{{ entidadData.empadronado }}</span>
+      </div>
+    </div>
   </div>
 </div>

@@ -1,10 +1,8 @@
-// src/app/guards/auth.service.ts
 import { Injectable } from '@angular/core';
-import { Router } from '@angular/router';
+import { HttpClient } from '@angular/common/http';
 import { BehaviorSubject, Observable, throwError } from 'rxjs';
 import { tap, catchError, map } from 'rxjs/operators';
-import { HttpClient } from '@angular/common/http';
-import { LoginRequest, LoginResponse } from '../models/auth.model';
+import { Router } from '@angular/router';
 import { jwtDecode } from 'jwt-decode';
 
 @Injectable({
@@ -12,42 +10,45 @@ import { jwtDecode } from 'jwt-decode';
 })
 export class AuthService {
   private readonly TOKEN_KEY = 'jwt_token';
-  private readonly USER_EMAIL_KEY = 'user_email'; // Mantener el email es opcional, pero menos crítico
+  private readonly ROLE_CLAIM_URI = 'http://schemas.microsoft.com/ws/2008/06/identity/claims/role';
 
-  private loggedIn = new BehaviorSubject<boolean>(this.hasToken());
-  isLoggedIn$ = this.loggedIn.asObservable();
+  private userRoleSubject = new BehaviorSubject<string | null>(this.getRoleFromToken());
+  public userRole$ = this.userRoleSubject.asObservable();
 
-  // Inicializa el BehaviorSubject con el rol decodificado del token
-  // Esto asegura que el rol esté disponible al recargar la página
-  private userRoleSubject = new BehaviorSubject<string | null>(this.loadUserRoleFromToken());
-  userRole$ = this.userRoleSubject.asObservable();
 
-  private loginApiUrl = '/api/auth/login';
-  private verificarApiUrl = '/api/auth/verificar';
-
-  get userRole(): string | null {
-    return this.userRoleSubject.value;
+  //authenticadion del token
+  //---------------------------------------------------------
+  public isAuthenticated(): boolean {
+    const token = this.getToken();
+    return !!token && !this.isTokenExpired(token);
   }
+  private isTokenExpired(token: string): boolean{
+    try{
+      const decoded: any = jwtDecode(token);
+      const expirationDate = new Date(0);
+      expirationDate.setUTCSeconds(decoded.exp);
+      return expirationDate.valueOf() < new Date().valueOf();
+    }catch(e){
+      return true
+  } 
+}
 
-  constructor(private router: Router, private http: HttpClient) {}
+//---------------------------------------------------------
+  // Usa la ruta relativa para el proxy
+private loginApiUrl = '/api/auth/login'; 
+private verificarApiUrl = '/api/auth/verificar';
 
-  private hasToken(): boolean {
-    const token = localStorage.getItem(this.TOKEN_KEY);
-    return !!token;
-  }
-  
-  // Este método ahora es el único que decodifica el rol del token guardado
-  private loadUserRoleFromToken(): string | null {
+  constructor(private http: HttpClient, private router: Router) { }
+
+  private getRoleFromToken(): string | null {
     const token = this.getToken();
     if (token) {
       try {
         const decodedToken: any = jwtDecode(token);
-        // Usa 'rol' para obtener el rol del token
-        const role = decodedToken['rol'];
-        // Si el rol es una cadena vacía, devuelve null en su lugar
-        return role || null; 
+        return decodedToken[this.ROLE_CLAIM_URI] || null;
       } catch (e) {
-        console.error('Error decoding the token:', e);
+        console.error('Error al decodificar el token:', e);
+        this.logout();
         return null;
       }
     }
@@ -58,78 +59,50 @@ export class AuthService {
     return localStorage.getItem(this.TOKEN_KEY);
   }
 
-  getCurrentUserRole(): string | null {
-    // Siempre decodifica el rol del token para asegurar que no ha sido manipulado
-    return this.loadUserRoleFromToken();
+  public getCurrentUserRole(): string | null {
+    return this.userRoleSubject.value;
   }
 
-  getCurrentUserEmail(): string | null {
-    // Decodifica el email del token en lugar de localStorage para mayor seguridad
+  public getCurrentUserEmail(): string | null {
     const token = this.getToken();
     if (token) {
       try {
         const decodedToken: any = jwtDecode(token);
         return decodedToken.sub || null;
       } catch (e) {
-        console.error('Error decoding email from token:', e);
+        console.error('Error al decodificar el email del token:', e);
         return null;
       }
     }
     return null;
   }
 
-  login(credentials: LoginRequest): Observable<any> {
-    return this.http.post<LoginResponse>(this.loginApiUrl, credentials)
+  login(credentials: any): Observable<any> {
+    return this.http.post<any>(this.loginApiUrl, credentials)
       .pipe(
         tap(response => {
           const token = response.token;
           localStorage.setItem(this.TOKEN_KEY, token);
-
           const decodedToken: any = jwtDecode(token);
-          const role = decodedToken['rol'];
-          const email = decodedToken.sub;
-
-          // Ya no es necesario guardar el rol y el email en localStorage por separado
-          this.loggedIn.next(true);
+          const role = decodedToken[this.ROLE_CLAIM_URI];
           this.userRoleSubject.next(role);
-
-          console.log(`Login successful for ${email} with role: ${role}`);
         }),
         catchError(error => {
-          console.error('Login error:', error);
-          return throwError(() => new Error('Invalid credentials or network error.'));
-        })
-      );
-  }
-
-  logout(): void {
-    localStorage.removeItem(this.TOKEN_KEY);
-    // Elimina también las claves obsoletas si todavía están ahí para limpiar
-    localStorage.removeItem('user_role');
-    localStorage.removeItem(this.USER_EMAIL_KEY);
-    
-    this.loggedIn.next(false);
-    this.userRoleSubject.next(null);
-    this.router.navigate(['/auth/login']);
-    console.log('Logout successful');
-  }
-
-  isLoggedIn(): boolean {
-    return this.hasToken();
-  }
-
+          console.error('Error de login:', error);
+          return throwError(() => new Error('Credenciales inválidas o error de red.'));
+        }));}
   verificarCredenciales(email: string | null, password: string): Observable<boolean> {
     if (!email) {
-      return throwError(() => new Error('User email not available.'));
+      return throwError(() => new Error('Email de usuario no disponible.'));
     }
     const credenciales = { login: email, clave: password };
-    return this.http.post(this.verificarApiUrl, credenciales)
+    return this.http.post<any>(this.verificarApiUrl, credenciales)
       .pipe(
         map(() => true),
-        catchError((error) => {
-          console.log('Credential verification error:', error);
-          return throwError(() => false);
-        })
-      );
-  }
-}
+        catchError(() => throwError(() => false))
+      );}
+  logout(): void {
+    localStorage.removeItem(this.TOKEN_KEY);
+    this.userRoleSubject.next(null);
+    this.router.navigate(['/auth/login']);
+  }}

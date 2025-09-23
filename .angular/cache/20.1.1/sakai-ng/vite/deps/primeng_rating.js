@@ -1,10 +1,10 @@
 import {
-  AutoFocus
-} from "./chunk-GLJ7J2V4.js";
-import {
   BaseEditableHolder
 } from "./chunk-6LGHJDCE.js";
 import "./chunk-H35APPLX.js";
+import {
+  AutoFocus
+} from "./chunk-GLJ7J2V4.js";
 import {
   StarFillIcon,
   StarIcon
@@ -16,12 +16,12 @@ import {
   BaseStyle
 } from "./chunk-X23Z3ZPX.js";
 import {
+  NG_VALUE_ACCESSOR
+} from "./chunk-ZMGJ2TH5.js";
+import {
   PrimeTemplate,
   SharedModule
 } from "./chunk-NIHKOJT4.js";
-import {
-  NG_VALUE_ACCESSOR
-} from "./chunk-ZMGJ2TH5.js";
 import "./chunk-UAMATYNM.js";
 import {
   bt,
